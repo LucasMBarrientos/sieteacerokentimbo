@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>7 a 0 - Sete a Zero</title>
+    <style>
+      :root {
+        --paper: #f5eedc;
+        --ink: #17130d;
+        --muted: #685f50;
+        --line: #d7c8a8;
+        --red: #c93228;
+        --blue: #1f5d8c;
+        --green: #23724a;
+        --gold: #d9a441;
+        --white: #fffaf0;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at 72% 18%, rgba(31, 93, 140, 0.2), transparent 25rem),
+          radial-gradient(circle at 14% 8%, rgba(217, 164, 65, 0.28), transparent 26rem),
+          linear-gradient(135deg, #f9f2df 0%, var(--paper) 54%, #efe1bd 100%);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      .home {
+        width: min(1180px, calc(100% - 32px));
+        min-height: 100vh;
+        margin: 0 auto;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        gap: 18px;
+        padding: 18px 0 24px;
+      }
+
+      header,
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 10px;
+        color: inherit;
+        text-decoration: none;
+        font-weight: 950;
+      }
+
+      .brand-main {
+        color: var(--red);
+        font-size: clamp(34px, 6vw, 72px);
+        line-height: 0.9;
+      }
+
+      .brand-sub {
+        color: var(--blue);
+        font-size: 13px;
+        text-transform: uppercase;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
+        gap: 34px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        padding: 6px 12px;
+        background: var(--white);
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 850;
+      }
+
+      h1 {
+        max-width: 770px;
+        margin: 18px 0 12px;
+        font-size: clamp(48px, 10vw, 112px);
+        line-height: 0.88;
+        letter-spacing: 0;
+      }
+
+      .score { color: var(--red); white-space: nowrap; }
+
+      p {
+        max-width: 650px;
+        margin: 0 0 22px;
+        color: var(--muted);
+        font-size: clamp(17px, 2vw, 21px);
+        line-height: 1.45;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        border: 2px solid var(--ink);
+        border-radius: 6px;
+        background: var(--red);
+        color: white;
+        box-shadow: 5px 5px 0 var(--ink);
+        padding: 0 18px;
+        font-weight: 950;
+        text-decoration: none;
+        transition: transform 120ms ease, box-shadow 120ms ease;
+      }
+
+      .btn:hover {
+        transform: translate(-1px, -1px);
+        box-shadow: 6px 6px 0 var(--ink);
+      }
+
+      .pitch {
+        position: relative;
+        aspect-ratio: 3 / 4;
+        width: min(100%, 410px);
+        margin-left: auto;
+        border: 3px solid rgba(255,255,255,0.8);
+        border-radius: 8px;
+        background:
+          linear-gradient(rgba(255,255,255,0.16) 2px, transparent 2px) 0 0 / 100% 25%,
+          var(--green);
+        box-shadow: 0 18px 50px rgba(38, 27, 12, 0.16);
+        overflow: hidden;
+      }
+
+      .pitch::before {
+        content: "";
+        position: absolute;
+        inset: 9%;
+        border: 2px solid rgba(255,255,255,0.58);
+      }
+
+      .pitch::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 34%;
+        aspect-ratio: 1;
+        border: 2px solid rgba(255,255,255,0.58);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .line {
+        position: absolute;
+        left: 9%;
+        right: 9%;
+        top: 50%;
+        height: 2px;
+        background: rgba(255,255,255,0.58);
+      }
+
+      .disc {
+        position: absolute;
+        left: var(--x);
+        top: var(--y);
+        z-index: 2;
+        width: 74px;
+        min-height: 58px;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: var(--gold);
+        transform: translate(-50%, -50%);
+        display: grid;
+        place-items: center;
+        padding: 7px;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .step {
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: rgba(255, 250, 240, 0.78);
+        padding: 12px;
+      }
+
+      .step b,
+      .step span { display: block; }
+
+      .step b { color: var(--red); }
+      .step span { color: var(--muted); font-size: 13px; margin-top: 3px; }
+
+      footer {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      @media (max-width: 820px) {
+        .hero { grid-template-columns: 1fr; }
+        .pitch { margin: 0 auto; }
+        .steps { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="home">
+      <header>
+        <a class="brand" href="/" aria-label="7 a 0">
+          <span class="brand-main">7:0</span>
+          <span class="brand-sub">arma · simula · 7 a 0</span>
+        </a>
+      </header>
+
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Copa de los suenos · draft 4-3-3</span>
+          <h1>Tira el dado. Arma tu once. Busca el <span class="score">7 a 0</span>.</h1>
+          <p>Sale un equipo al azar, elegis un jugador, completas los 11 y simulas la copa.</p>
+          <a class="btn" href="/play">Jugar ahora -></a>
+        </div>
+
+        <div class="pitch" aria-label="Equipo de muestra">
+          <span class="line"></span>
+          <span class="disc" style="--x:50%;--y:88%">POR</span>
+          <span class="disc" style="--x:18%;--y:70%">LI</span>
+          <span class="disc" style="--x:39%;--y:74%">DFC</span>
+          <span class="disc" style="--x:61%;--y:74%">DFC</span>
+          <span class="disc" style="--x:82%;--y:70%">LD</span>
+          <span class="disc" style="--x:30%;--y:50%">MEI</span>
+          <span class="disc" style="--x:50%;--y:56%">VOL</span>
+          <span class="disc" style="--x:70%;--y:50%">MC</span>
+          <span class="disc" style="--x:22%;--y:24%">EI</span>
+          <span class="disc" style="--x:50%;--y:18%">DC</span>
+          <span class="disc" style="--x:78%;--y:24%">ED</span>
+        </div>
+      </section>
+
+      <section class="steps" aria-label="Como se juega">
+        <div class="step"><b>01 · Tira</b><span>Sortea un equipo candidato.</span></div>
+        <div class="step"><b>02 · Arma</b><span>Elige un jugador que encaje.</span></div>
+        <div class="step"><b>03 · Simula</b><span>Mira si tu equipo gana la copa.</span></div>
+      </section>
+
+      <footer>
+        <span>7a0 local · prototipo</span>
+        <span>7 equipos · 77 jugadores</span>
+      </footer>
+    </main>
+  </body>
+</html>

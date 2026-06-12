@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jugar - 7 a 0</title>
+    <style>
+      :root {
+        --paper: #f5eedc;
+        --ink: #17130d;
+        --muted: #685f50;
+        --line: #d7c8a8;
+        --red: #c93228;
+        --blue: #1f5d8c;
+        --green: #23724a;
+        --gold: #d9a441;
+        --white: #fffaf0;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #f9f2df 0%, var(--paper) 54%, #efe1bd 100%);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      button { font: inherit; }
+
+      .page {
+        width: min(1280px, calc(100% - 24px));
+        margin: 0 auto;
+        padding: 14px 0 24px;
+      }
+
+      .site-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 14px;
+      }
+
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: inherit;
+        text-decoration: none;
+        font-weight: 950;
+      }
+
+      .logo-mark {
+        color: var(--red);
+        font-size: clamp(30px, 5vw, 56px);
+        line-height: 0.9;
+      }
+
+      .logo-copy {
+        display: grid;
+        color: var(--blue);
+        font-size: 12px;
+        line-height: 1.1;
+        text-transform: uppercase;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        min-height: 30px;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        padding: 0 10px;
+        background: var(--white);
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 850;
+      }
+
+      .draft-layout {
+        display: grid;
+        grid-template-columns: minmax(280px, 360px) minmax(340px, 1fr) minmax(270px, 330px);
+        gap: 14px;
+        align-items: start;
+      }
+
+      .panel,
+      .box,
+      .setup {
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: rgba(255, 250, 240, 0.84);
+        box-shadow: 6px 6px 0 rgba(23, 19, 13, 0.9);
+      }
+
+      .setup {
+        display: grid;
+        gap: 12px;
+        padding: 12px;
+        margin-bottom: 12px;
+      }
+
+      .setup-group {
+        display: grid;
+        gap: 8px;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+
+      .chip {
+        border: 2px solid var(--line);
+        border-radius: 999px;
+        background: white;
+        padding: 7px 10px;
+        color: var(--ink);
+        font-weight: 850;
+        cursor: pointer;
+      }
+
+      .chip.is-active {
+        border-color: var(--ink);
+        background: var(--gold);
+      }
+
+      .panel-head,
+      .box-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        border-bottom: 2px solid var(--ink);
+        padding: 12px;
+      }
+
+      .panel-body,
+      .box-body {
+        padding: 12px;
+      }
+
+      .btn {
+        min-height: 44px;
+        border: 2px solid var(--ink);
+        border-radius: 6px;
+        background: var(--red);
+        color: white;
+        box-shadow: 4px 4px 0 var(--ink);
+        padding: 0 14px;
+        font-weight: 950;
+        cursor: pointer;
+      }
+
+      .btn.secondary {
+        background: white;
+        color: var(--ink);
+      }
+
+      .btn:disabled,
+      .player:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+
+      .roll-idle {
+        min-height: 92px;
+        display: grid;
+        place-items: center;
+        border: 2px dashed var(--line);
+        border-radius: 8px;
+        color: var(--muted);
+        text-align: center;
+        padding: 12px;
+        font-weight: 850;
+      }
+
+      .roll-hit strong,
+      .roll-hit span {
+        display: block;
+      }
+
+      .roll-hit strong {
+        color: var(--red);
+        font-size: 22px;
+      }
+
+      .players {
+        display: grid;
+        gap: 8px;
+        margin-top: 12px;
+      }
+
+      .player {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 50px;
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: white;
+        box-shadow: 3px 3px 0 var(--ink);
+        padding: 8px 10px;
+        text-align: left;
+        cursor: pointer;
+      }
+
+      .tag {
+        min-width: 42px;
+        border-radius: 999px;
+        background: var(--blue);
+        color: white;
+        padding: 4px 8px;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 950;
+      }
+
+      .rating {
+        color: var(--red);
+        font-weight: 950;
+      }
+
+      .pitch-outer {
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: var(--ink);
+        overflow: hidden;
+        box-shadow: 6px 6px 0 rgba(23, 19, 13, 0.9);
+      }
+
+      .ad-strip {
+        min-height: 30px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        background: var(--white);
+        border-bottom: 2px solid var(--ink);
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 850;
+        white-space: nowrap;
+      }
+
+      .ad-strip:last-child {
+        border-top: 2px solid var(--ink);
+        border-bottom: 0;
+      }
+
+      .ticker {
+        display: inline-block;
+        padding-left: 12px;
+      }
+
+      .pitch-wrap {
+        padding: 10px;
+      }
+
+      .pitch {
+        position: relative;
+        aspect-ratio: 3 / 4;
+        width: min(100%, 520px);
+        margin: 0 auto;
+        border: 3px solid rgba(255,255,255,0.8);
+        border-radius: 8px;
+        background:
+          linear-gradient(rgba(255,255,255,0.16) 2px, transparent 2px) 0 0 / 100% 25%,
+          var(--green);
+        overflow: hidden;
+      }
+
+      .pitch svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        fill: none;
+        stroke: rgba(255,255,255,0.58);
+        stroke-width: 2;
+      }
+
+      .mk-fill { fill: rgba(255,255,255,0.58); stroke: none; }
+
+      .disc {
+        position: absolute;
+        left: var(--x);
+        top: var(--y);
+        z-index: 2;
+        width: 78px;
+        min-height: 62px;
+        padding: 7px 6px;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: #fff8e5;
+        transform: translate(-50%, -50%);
+        text-align: center;
+      }
+
+      .disc.filled {
+        background: var(--gold);
+      }
+
+      .disc-pos,
+      .disc-name,
+      .disc-rate {
+        display: block;
+      }
+
+      .disc-pos {
+        color: var(--red);
+        font-size: 11px;
+        font-weight: 950;
+      }
+
+      .disc-name {
+        min-height: 16px;
+        margin-top: 2px;
+        font-size: 11px;
+        font-weight: 900;
+        overflow-wrap: anywhere;
+      }
+
+      .disc-rate {
+        color: var(--muted);
+        font-size: 10px;
+        font-weight: 850;
+      }
+
+      .ratings {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .rating-card {
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255,255,255,0.55);
+        padding: 10px;
+      }
+
+      .rating-card b,
+      .rating-card span {
+        display: block;
+      }
+
+      .rating-card b {
+        color: var(--red);
+        font-size: 22px;
+      }
+
+      .rating-card span {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 850;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+
+      td {
+        border-bottom: 1px solid var(--line);
+        padding: 8px 4px;
+      }
+
+      td.pos {
+        width: 44px;
+        color: var(--red);
+        font-weight: 950;
+      }
+
+      td.val {
+        width: 38px;
+        text-align: right;
+        font-weight: 950;
+      }
+
+      .result {
+        margin-top: 12px;
+        border-top: 2px solid var(--ink);
+        padding-top: 10px;
+        white-space: pre-wrap;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.45;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      .cup-view {
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background:
+          radial-gradient(circle at 16% 14%, rgba(217, 164, 65, 0.28), transparent 22rem),
+          radial-gradient(circle at 82% 0%, rgba(31, 93, 140, 0.18), transparent 24rem),
+          rgba(255, 250, 240, 0.92);
+        box-shadow: 6px 6px 0 rgba(23, 19, 13, 0.9);
+        overflow: hidden;
+      }
+
+      .cup-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 18px;
+        align-items: center;
+        border-bottom: 2px solid var(--ink);
+        padding: 18px;
+      }
+
+      .cup-kicker {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .cup-title {
+        margin: 4px 0 0;
+        color: var(--red);
+        font-size: clamp(34px, 7vw, 82px);
+        line-height: 0.9;
+        letter-spacing: 0;
+      }
+
+      .champ-card {
+        min-width: min(100%, 260px);
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: var(--gold);
+        box-shadow: 4px 4px 0 var(--ink);
+        padding: 12px;
+        text-align: center;
+      }
+
+      .champ-card .crest {
+        width: 64px;
+        height: 72px;
+        margin: 0 auto 8px;
+        font-size: 22px;
+      }
+
+      .champ-card strong,
+      .champ-card span {
+        display: block;
+      }
+
+      .champ-card strong {
+        font-size: 20px;
+      }
+
+      .champ-card span {
+        color: rgba(23, 19, 13, 0.72);
+        font-size: 12px;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .cup-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 18px;
+        border-bottom: 2px solid var(--ink);
+      }
+
+      .bracket {
+        display: grid;
+        grid-template-columns: repeat(var(--rounds), minmax(240px, 1fr));
+        gap: 16px;
+        overflow-x: auto;
+        padding: 18px;
+      }
+
+      .round {
+        display: grid;
+        gap: 12px;
+        align-content: center;
+        min-width: 240px;
+      }
+
+      .round-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 950;
+        text-transform: uppercase;
+      }
+
+      .match-card {
+        position: relative;
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        background: white;
+        box-shadow: 4px 4px 0 var(--ink);
+        overflow: hidden;
+      }
+
+      .match-card::after {
+        content: "";
+        position: absolute;
+        right: -18px;
+        top: 50%;
+        width: 18px;
+        border-top: 2px solid rgba(23, 19, 13, 0.55);
+      }
+
+      .round:last-child .match-card::after {
+        display: none;
+      }
+
+      .team-row {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 9px;
+        min-height: 50px;
+        padding: 8px;
+      }
+
+      .team-row + .team-row {
+        border-top: 1px solid var(--line);
+      }
+
+      .team-row.winner {
+        background: rgba(217, 164, 65, 0.26);
+      }
+
+      .team-name {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 13px;
+        font-weight: 900;
+      }
+
+      .score-pill {
+        min-width: 34px;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: var(--white);
+        padding: 3px 7px;
+        text-align: center;
+        font-weight: 950;
+      }
+
+      .winner .score-pill {
+        background: var(--red);
+        color: white;
+      }
+
+      .crest {
+        display: grid;
+        place-items: center;
+        width: 34px;
+        height: 38px;
+        border: 2px solid var(--ink);
+        border-radius: 10px 10px 14px 14px;
+        background: var(--blue);
+        color: white;
+        font-size: 11px;
+        font-weight: 950;
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+
+      .crest.alt-1 { background: var(--red); }
+      .crest.alt-2 { background: var(--green); }
+      .crest.alt-3 { background: var(--gold); color: var(--ink); }
+      .crest.alt-4 { background: #6b3fa0; }
+
+      .cup-note {
+        border-top: 2px solid var(--ink);
+        padding: 12px 18px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 850;
+      }
+
+      @media (max-width: 1040px) {
+        .draft-layout {
+          grid-template-columns: 1fr;
+        }
+
+        .pitch {
+          width: min(100%, 440px);
+        }
+      }
+
+      @media (max-width: 560px) {
+        .page { width: min(100% - 16px, 1280px); }
+        .site-header { align-items: flex-start; flex-direction: column; }
+        .disc { width: 64px; min-height: 54px; }
+        .cup-hero { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="site-header">
+        <a class="logo" href="/" aria-label="Volver al inicio">
+          <span class="logo-mark">7:0</span>
+          <span class="logo-copy"><span>SETE A ZERO</span><span>arma · simula · 7 a 0</span></span>
+        </a>
+        <span class="eyebrow" id="top-state">4-3-3 · Equilibrado · Clasico</span>
+      </header>
+
+      <div class="draft-layout" id="draft-layout">
+        <section>
+          <div class="setup">
+            <div class="setup-group">
+              <span class="eyebrow">Formacion</span>
+              <div class="chips" aria-label="Formacion">
+                <button class="chip is-active">4-3-3</button>
+              </div>
+            </div>
+            <div class="setup-group">
+              <span class="eyebrow">Estilo</span>
+              <div class="chips" aria-label="Estilo">
+                <button class="chip is-active">Equilibrado</button>
+              </div>
+            </div>
+            <div class="setup-group">
+              <span class="eyebrow">Modo · dificultad</span>
+              <div class="chips" aria-label="Modo">
+                <button class="chip is-active">Clasico</button>
+                <button class="chip">De memoria</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <span class="eyebrow">Sorteo</span>
+              <button class="btn" id="roll">Tirar 🎲</button>
+            </div>
+            <div class="panel-body">
+              <div class="roll-idle" id="drawn">Tira para sortear una seleccion y un Mundial</div>
+              <div class="players" id="players"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="pitch-outer" aria-label="Cancha">
+          <div class="ad-strip"><span class="ticker">anunciate aqui · contacto · prototipo local · anunciate aqui · contacto</span></div>
+          <div class="pitch-wrap">
+            <div class="pitch">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="0" y1="200" x2="300" y2="200"></line>
+                <circle cx="150" cy="200" r="46"></circle>
+                <circle cx="150" cy="200" r="2.4" class="mk-fill"></circle>
+                <path d="M62 0 V60 H238 V0"></path>
+                <path d="M112 0 V22 H188 V0"></path>
+                <circle cx="150" cy="40" r="2.4" class="mk-fill"></circle>
+                <path d="M110.8 60 A44 44 0 0 0 189.2 60"></path>
+                <path d="M62 400 V340 H238 V400"></path>
+                <path d="M112 400 V378 H188 V400"></path>
+                <circle cx="150" cy="360" r="2.4" class="mk-fill"></circle>
+                <path d="M110.8 340 A44 44 0 0 1 189.2 340"></path>
+              </svg>
+              <div class="disc" data-pos="GK" data-label="POR" style="--x:50%;--y:90%"></div>
+              <div class="disc" data-pos="DEF" data-label="LD" style="--x:80%;--y:74%"></div>
+              <div class="disc" data-pos="DEF" data-label="DFC" style="--x:63%;--y:76%"></div>
+              <div class="disc" data-pos="DEF" data-label="DFC" style="--x:37%;--y:76%"></div>
+              <div class="disc" data-pos="DEF" data-label="LI" style="--x:20%;--y:74%"></div>
+              <div class="disc" data-pos="MID" data-label="VOL" style="--x:50%;--y:60%"></div>
+              <div class="disc" data-pos="MID" data-label="MC" style="--x:65%;--y:50%"></div>
+              <div class="disc" data-pos="MID" data-label="MEI" style="--x:35%;--y:50%"></div>
+              <div class="disc" data-pos="FWD" data-label="ED" style="--x:82%;--y:22%"></div>
+              <div class="disc" data-pos="FWD" data-label="DC" style="--x:50%;--y:17%"></div>
+              <div class="disc" data-pos="FWD" data-label="EI" style="--x:18%;--y:22%"></div>
+            </div>
+          </div>
+          <div class="ad-strip"><span class="ticker">anunciate aqui · contacto · prototipo local · anunciate aqui · contacto</span></div>
+        </section>
+
+        <aside class="box">
+          <div class="box-head">
+            <span class="eyebrow" id="box-count">Box score · 0/11</span>
+            <button class="btn secondary" id="reset">Reset</button>
+          </div>
+          <div class="box-body">
+            <div class="ratings">
+              <div class="rating-card"><b id="atk">-</b><span>ataque</span></div>
+              <div class="rating-card"><b id="def">-</b><span>defensa</span></div>
+            </div>
+            <table>
+              <tbody id="box-table"></tbody>
+            </table>
+            <button class="btn" id="simulate" disabled style="width:100%;margin-top:12px">Simular el Mundial -></button>
+            <pre class="result" id="result">Completa la alineacion para simular.</pre>
+          </div>
+        </aside>
+      </div>
+
+      <section class="cup-view hidden" id="cup-view" aria-live="polite">
+        <div class="cup-hero">
+          <div>
+            <span class="cup-kicker">Resultado oficial</span>
+            <h1 class="cup-title">Cuadro de la Copa</h1>
+          </div>
+          <div class="champ-card" id="champ-card"></div>
+        </div>
+        <div class="cup-actions">
+          <button class="btn secondary" id="back-to-team">Ver equipo</button>
+          <button class="btn" id="new-cup">Simular otra copa</button>
+          <button class="btn secondary" id="new-game">Nuevo draft</button>
+        </div>
+        <div class="bracket" id="bracket"></div>
+        <div class="cup-note" id="cup-note"></div>
+      </section>
+    </main>
+
+    <script>
+      const slots = [
+        { pos: "GK", label: "POR" },
+        { pos: "DEF", label: "LD" },
+        { pos: "DEF", label: "DFC" },
+        { pos: "DEF", label: "DFC" },
+        { pos: "DEF", label: "LI" },
+        { pos: "MID", label: "VOL" },
+        { pos: "MID", label: "MC" },
+        { pos: "MID", label: "MEI" },
+        { pos: "FWD", label: "ED" },
+        { pos: "FWD", label: "DC" },
+        { pos: "FWD", label: "EI" },
+      ];
+      const limits = { GK: 1, DEF: 4, MID: 3, FWD: 3 };
+      const positionGroups = {
+        GK: ["GK", "ARQ", "POR"],
+        DEF: ["DEF", "DFC", "LI", "LD", "CB", "LB", "RB"],
+        MID: ["MID", "MCD", "MC", "MI", "MD", "MO", "VOL", "MEI", "CM", "DM", "AM", "LM", "RM"],
+        FWD: ["FWD", "DC", "SD", "EXI", "EXD", "EI", "ED", "ST", "CF", "LW", "RW"],
+      };
+      let teams = [];
+      let selected = [];
+      let currentTeam = null;
+      let lastCup = null;
+
+      const $ = (selector) => document.querySelector(selector);
+      const $$ = (selector) => Array.from(document.querySelectorAll(selector));
+
+      function usedByPos(pos) {
+        return selected.filter((player) => player.slotPos === pos).length;
+      }
+
+      function playerPositions(player) {
+        return String(player.pos || "")
+          .split(",")
+          .map((pos) => pos.trim().toUpperCase())
+          .filter(Boolean);
+      }
+
+      function compatibleGroups(player) {
+        const positions = playerPositions(player);
+        const groups = [];
+        positions.forEach((pos) => {
+          const match = Object.entries(positionGroups).find(([, aliases]) => aliases.includes(pos));
+          if (match && !groups.includes(match[0])) groups.push(match[0]);
+        });
+        return groups;
+      }
+
+      function pickSlotPos(player) {
+        return compatibleGroups(player).find((group) => usedByPos(group) < limits[group]);
+      }
+
+      function canPickPlayer(player) {
+        return Boolean(pickSlotPos(player));
+      }
+
+      function avg(players) {
+        if (!players.length) return 0;
+        return players.reduce((sum, player) => sum + player.rating, 0) / players.length;
+      }
+
+      async function loadTeams() {
+        const response = await fetch("/teams");
+        const data = await response.json();
+        teams = data.teams;
+      }
+
+      function playerForSlot(slotIndex) {
+        const slot = slots[slotIndex];
+        const posIndex = slots.slice(0, slotIndex + 1).filter((item) => item.pos === slot.pos).length - 1;
+        return selected.filter((player) => player.slotPos === slot.pos)[posIndex];
+      }
+
+      function renderPitch() {
+        $$(".disc").forEach((disc, index) => {
+          const player = playerForSlot(index);
+          disc.classList.toggle("filled", Boolean(player));
+          disc.innerHTML = `
+            <span class="disc-pos">${disc.dataset.label}</span>
+            <span class="disc-name">${player ? player.name : "-"}</span>
+            <span class="disc-rate">${player ? player.rating : ""}</span>
+          `;
+        });
+      }
+
+      function renderBox() {
+        $("#box-count").textContent = `Box score · ${selected.length}/11`;
+        $("#top-state").textContent = selected.length === 11 ? "Alineacion completa" : "4-3-3 · Equilibrado · Clasico";
+        $("#box-table").innerHTML = slots.map((slot, index) => {
+          const player = playerForSlot(index);
+          return `
+            <tr class="${player ? "" : "empty"}">
+              <td class="pos">${slot.label}</td>
+              <td>${player ? player.name : "-"}</td>
+              <td class="val">${player ? player.rating : ""}</td>
+            </tr>
+          `;
+        }).join("");
+
+        const attackers = selected.filter((player) => player.slotPos === "MID" || player.slotPos === "FWD");
+        const defenders = selected.filter((player) => player.slotPos === "GK" || player.slotPos === "DEF");
+        $("#atk").textContent = attackers.length ? Math.round(avg(attackers)) : "-";
+        $("#def").textContent = defenders.length ? Math.round(avg(defenders)) : "-";
+        $("#simulate").disabled = selected.length < 11;
+      }
+
+      function renderPlayers() {
+        if (!currentTeam) {
+          $("#players").innerHTML = "";
+          return;
+        }
+
+        $("#players").innerHTML = currentTeam.players.map((player, index) => {
+          const alreadyPicked = selected.some((item) => item.name === player.name && item.pos === player.pos);
+          const slotPos = pickSlotPos(player);
+          const disabled = !slotPos || alreadyPicked;
+          const tag = slotPos || playerPositions(player)[0] || "?";
+          return `
+            <button class="player" data-index="${index}" ${disabled ? "disabled" : ""}>
+              <span class="tag">${tag}</span>
+              <span>${player.name}</span>
+              <span class="rating">${player.rating}</span>
+            </button>
+          `;
+        }).join("");
+
+        $$("#players .player").forEach((button) => {
+          button.addEventListener("click", () => pickPlayer(Number(button.dataset.index)));
+        });
+      }
+
+      function renderAll() {
+        renderPitch();
+        renderBox();
+        renderPlayers();
+      }
+
+      function initials(name) {
+        return name
+          .split(/\s+/)
+          .filter(Boolean)
+          .slice(0, 2)
+          .map((part) => part[0])
+          .join("")
+          .toUpperCase();
+      }
+
+      function crestClass(name) {
+        let hash = 0;
+        for (const char of name) hash += char.charCodeAt(0);
+        return `crest alt-${hash % 5}`;
+      }
+
+      function scoreForMatch(match) {
+        const winnerIsA = match.winner === match.a;
+        const ratingGap = Math.abs(match.a_rating - match.b_rating);
+        const baseWinner = Math.min(7, 1 + Math.floor(ratingGap / 4) + Math.floor(Math.random() * 3));
+        const loser = Math.max(0, baseWinner - 1 - Math.floor(Math.random() * 3));
+        return winnerIsA
+          ? { a: baseWinner, b: loser }
+          : { a: loser, b: baseWinner };
+      }
+
+      function roundName(index, total) {
+        const teamsInRound = 2 ** (total - index);
+        if (teamsInRound === 64) return "Treintaidosavos";
+        if (teamsInRound === 32) return "Dieciseisavos";
+        if (teamsInRound === 16) return "Octavos";
+        if (teamsInRound === 8) return "Cuartos";
+        if (teamsInRound === 4) return "Semifinal";
+        if (teamsInRound === 2) return "Final";
+        return `Ronda ${index + 1}`;
+      }
+
+      function teamRow(name, score, winner) {
+        return `
+          <div class="team-row ${winner ? "winner" : ""}">
+            <span class="${crestClass(name)}">${initials(name)}</span>
+            <span class="team-name" title="${name}">${name}</span>
+            <span class="score-pill">${score}</span>
+          </div>
+        `;
+      }
+
+      function renderCupView(data) {
+        const rounds = data.rounds.map((round) => ({
+          matches: round.matches.map((match) => ({
+            ...match,
+            score: scoreForMatch(match),
+          })),
+        }));
+
+        $("#champ-card").innerHTML = `
+          <span class="${crestClass(data.champion)}">${initials(data.champion)}</span>
+          <span>Campeon</span>
+          <strong>${data.champion}</strong>
+        `;
+
+        $("#bracket").style.setProperty("--rounds", rounds.length);
+        $("#bracket").innerHTML = rounds.map((round, roundIndex) => `
+          <section class="round">
+            <div class="round-title">
+              <span>${roundName(roundIndex, rounds.length)}</span>
+              <span>${round.matches.length} partidos</span>
+            </div>
+            ${round.matches.map((match) => `
+              <article class="match-card">
+                ${teamRow(match.a, match.score.a, match.winner === match.a)}
+                ${teamRow(match.b, match.score.b, match.winner === match.b)}
+              </article>
+            `).join("")}
+          </section>
+        `).join("");
+
+        const userPath = rounds
+          .flatMap((round, index) => round.matches.map((match) => ({ ...match, round: roundName(index, rounds.length) })))
+          .filter((match) => match.a === "Tu Equipo" || match.b === "Tu Equipo" || match.winner === "Tu Equipo");
+        $("#cup-note").textContent = userPath.length
+          ? `Tu Equipo aparece en ${userPath.length} instancia(s) del cuadro.`
+          : "Tu Equipo quedo fuera del cuadro final por el ajuste de cantidad de equipos.";
+
+        $("#draft-layout").classList.add("hidden");
+        $("#cup-view").classList.remove("hidden");
+        $("#top-state").textContent = `Campeon: ${data.champion}`;
+        lastCup = data;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function rollTeam() {
+        if (!teams.length || selected.length >= 11) return;
+        currentTeam = teams[Math.floor(Math.random() * teams.length)];
+        $("#drawn").innerHTML = `
+          <div class="roll-hit">
+            <span>Salio</span>
+            <strong>${currentTeam.name}</strong>
+            <span>elige un jugador</span>
+          </div>
+        `;
+        $("#result").textContent = "Sorteo abierto. Elige un jugador o tira de nuevo.";
+        renderPlayers();
+      }
+
+      function pickPlayer(index) {
+        const player = currentTeam.players[index];
+        const slotPos = player ? pickSlotPos(player) : null;
+        if (!player || !slotPos) return;
+        selected.push({ ...player, slotPos });
+        currentTeam = null;
+        $("#players").innerHTML = "";
+        $("#drawn").innerHTML = `
+          <div class="roll-hit">
+            <span>Fichado</span>
+            <strong>${player.name}</strong>
+            <span>${11 - selected.length} lugares restantes</span>
+          </div>
+        `;
+        if (selected.length === 11) {
+          $("#drawn").innerHTML = '<div class="roll-hit"><strong>Alineacion completa</strong><span>Simula el Mundial.</span></div>';
+          $("#result").textContent = "Tu equipo esta listo. Que ruede la copa.";
+        }
+        renderAll();
+      }
+
+      async function simulateCup() {
+        $("#result").textContent = "Simulando el Mundial...";
+        const response = await fetch("/simulate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ players: selected }),
+        });
+        const data = await response.json();
+        renderCupView(data);
+      }
+
+      function resetGame() {
+        selected = [];
+        currentTeam = null;
+        lastCup = null;
+        $("#cup-view").classList.add("hidden");
+        $("#draft-layout").classList.remove("hidden");
+        $("#players").innerHTML = "";
+        $("#drawn").textContent = "Tira para sortear una seleccion y un Mundial";
+        $("#result").textContent = "Completa la alineacion para simular.";
+        renderAll();
+      }
+
+      $("#roll").addEventListener("click", rollTeam);
+      $("#reset").addEventListener("click", resetGame);
+      $("#simulate").addEventListener("click", simulateCup);
+      $("#back-to-team").addEventListener("click", () => {
+        $("#cup-view").classList.add("hidden");
+        $("#draft-layout").classList.remove("hidden");
+        $("#top-state").textContent = selected.length === 11 ? "Alineacion completa" : "4-3-3 Â· Equilibrado Â· Clasico";
+      });
+      $("#new-cup").addEventListener("click", simulateCup);
+      $("#new-game").addEventListener("click", resetGame);
+
+      loadTeams()
+        .then(renderAll)
+        .catch(() => {
+          $("#result").textContent = "No se pudieron cargar los equipos.";
+        });
+    </script>
+  </body>
+</html>

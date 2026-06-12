@@ -1,0 +1,4227 @@
+{
+  "teams": [
+    {
+      "name": "Altardez Verdi-Rojo",
+      "players": [
+        {
+          "name": "Gubaiana, Dorival",
+          "pos": "ARQ",
+          "rating": 80,
+          "salary": 45000000
+        },
+        {
+          "name": "Rhisken, Fuhre",
+          "pos": "ARQ",
+          "rating": 66,
+          "salary": 600000
+        },
+        {
+          "name": "Mikelar, Carlos",
+          "pos": "DFC",
+          "rating": 80,
+          "salary": 35000000
+        },
+        {
+          "name": "Naskit, Humre",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Xupa, Aron",
+          "pos": "DFC, LI, LD",
+          "rating": 81,
+          "salary": 65000000
+        },
+        {
+          "name": "Gonsalvo, Brian",
+          "pos": "LI, LD, MI",
+          "rating": 76,
+          "salary": 30000000
+        },
+        {
+          "name": "Nazario, Carlos",
+          "pos": "LD, DFC",
+          "rating": 82,
+          "salary": 50000000
+        },
+        {
+          "name": "Mahejović, Mirko",
+          "pos": "LI",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Tolcho, Ezequiel",
+          "pos": "MCD",
+          "rating": 84,
+          "salary": 80000000
+        },
+        {
+          "name": "Uribarra, Joaquín",
+          "pos": "MI, MC",
+          "rating": 60,
+          "salary": 600000
+        },
+        {
+          "name": "Odol, Rafael",
+          "pos": "MI, MC, MD, MO",
+          "rating": 76,
+          "salary": 15000000
+        },
+        {
+          "name": "Rebeco, Marcos",
+          "pos": "MD, MC",
+          "rating": 63,
+          "salary": 900000
+        },
+        {
+          "name": "Mané-Kané",
+          "pos": "MCD, MC",
+          "rating": 72,
+          "salary": 3000000
+        },
+        {
+          "name": "Gentza, Martín",
+          "pos": "MO, MC, SD",
+          "rating": 81,
+          "salary": 35000000
+        },
+        {
+          "name": "Mithid, Mithu",
+          "pos": "MO, MC, SD",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Calé, Santiago",
+          "pos": "MC",
+          "rating": 81,
+          "salary": 55000000
+        },
+        {
+          "name": "Timbinho",
+          "pos": "MI, MC, LI, EXI",
+          "rating": 68,
+          "salary": 10000000
+        },
+        {
+          "name": "Balbón, Ricardo",
+          "pos": "SD, DC",
+          "rating": 83,
+          "salary": 75000000
+        },
+        {
+          "name": "Castillo, Teófilo",
+          "pos": "SD",
+          "rating": 66,
+          "salary": 3000000
+        },
+        {
+          "name": "Gentza, Saúl",
+          "pos": "DC",
+          "rating": 85,
+          "salary": 55000000
+        }
+      ]
+    },
+    {
+      "name": "Asociación Alburgo de Kentucky",
+      "players": [
+        {
+          "name": "García, Héctor",
+          "pos": "ARQ",
+          "rating": 76,
+          "salary": 10000000
+        },
+        {
+          "name": "Guto, Xavier",
+          "pos": "ARQ",
+          "rating": 79,
+          "salary": 60000000
+        },
+        {
+          "name": "Das Gracas, Eusebio",
+          "pos": "DFC",
+          "rating": 77,
+          "salary": 40000000
+        },
+        {
+          "name": "León, Emilio",
+          "pos": "DFC",
+          "rating": 77,
+          "salary": 45000000
+        },
+        {
+          "name": "Fleurquin, Barril",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 10000000
+        },
+        {
+          "name": "Pérez, Luciano",
+          "pos": "LD",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Maiolo, Mattia",
+          "pos": "LI",
+          "rating": 75,
+          "salary": 10000000
+        },
+        {
+          "name": "Cantudo, José",
+          "pos": "LD",
+          "rating": 69,
+          "salary": 4000000
+        },
+        {
+          "name": "Vilinho",
+          "pos": "LI",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Ros, Martín",
+          "pos": "MCD",
+          "rating": 73,
+          "salary": 2000000
+        },
+        {
+          "name": "Ortíz Almendari, Fabricio",
+          "pos": "MC",
+          "rating": 77,
+          "salary": 45000000
+        },
+        {
+          "name": "Berhuete, Hugo",
+          "pos": "MC",
+          "rating": 74,
+          "salary": 30000000
+        },
+        {
+          "name": "Mikoteit, Santiago",
+          "pos": "MC",
+          "rating": 76,
+          "salary": 30000000
+        },
+        {
+          "name": "Ricardinho Jr",
+          "pos": "MO, EXD, MC",
+          "rating": 70,
+          "salary": 10000000
+        },
+        {
+          "name": "Pedreira, Ariel",
+          "pos": "MO",
+          "rating": 80,
+          "salary": 45000000
+        },
+        {
+          "name": "Atawalpa, Yupan",
+          "pos": "SD",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Guanca, Pedro",
+          "pos": "MCD",
+          "rating": 79,
+          "salary": 55000000
+        },
+        {
+          "name": "Cueto, Patricio",
+          "pos": "DC",
+          "rating": 81,
+          "salary": 40000000
+        },
+        {
+          "name": "Fleurquin, Maximiliano",
+          "pos": "DC",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "McLaughllin, Matthew",
+          "pos": "SD, MO, EXI, EXD, DC, MD",
+          "rating": 75,
+          "salary": 35000000
+        }
+      ]
+    },
+    {
+      "name": "Asociación Alburgo de Maltania",
+      "players": [
+        {
+          "name": "Peterota, Dario",
+          "pos": "ARQ",
+          "rating": 69,
+          "salary": 900000
+        },
+        {
+          "name": "Jovinelli, Luca",
+          "pos": "ARQ",
+          "rating": 72,
+          "salary": 35000000
+        },
+        {
+          "name": "Fiorentini, Mario",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Kolov, Franco",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Ness, Carlton",
+          "pos": "DFC",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Peñalba, Pablo",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Sosa, Gabriel",
+          "pos": "LD",
+          "rating": 69,
+          "salary": 2000000
+        },
+        {
+          "name": "Mabey, Cixto",
+          "pos": "LD",
+          "rating": 71,
+          "salary": 4000000
+        },
+        {
+          "name": "Rodríguez, Luis",
+          "pos": "LI",
+          "rating": 70,
+          "salary": 4000000
+        },
+        {
+          "name": "Bjarnason, Israel",
+          "pos": "LI",
+          "rating": 58,
+          "salary": 90000
+        },
+        {
+          "name": "Gómez, Fernando",
+          "pos": "LI",
+          "rating": 62,
+          "salary": 200000
+        },
+        {
+          "name": "Zumata, Carlos",
+          "pos": "MCD",
+          "rating": 73,
+          "salary": 15000000
+        },
+        {
+          "name": "Enstero, Germán",
+          "pos": "MCD",
+          "rating": 67,
+          "salary": 2000000
+        },
+        {
+          "name": "Dalbate, Teodoro",
+          "pos": "MC",
+          "rating": 73,
+          "salary": 5000000
+        },
+        {
+          "name": "Turker, Yamil",
+          "pos": "MC",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Rose, Damian",
+          "pos": "MC",
+          "rating": 77,
+          "salary": 35000000
+        },
+        {
+          "name": "Gómez, Ulises",
+          "pos": "MC",
+          "rating": 60,
+          "salary": 400000
+        },
+        {
+          "name": "Hadingham, Blaz",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Gaudeane, Ramiro",
+          "pos": "MO",
+          "rating": 73,
+          "salary": 3000000
+        },
+        {
+          "name": "Quiñónez, Pedro",
+          "pos": "MO",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Fulei, Ramiro",
+          "pos": "DC",
+          "rating": 72,
+          "salary": 3000000
+        },
+        {
+          "name": "Acosta, Luis",
+          "pos": "DC",
+          "rating": 75,
+          "salary": 10000000
+        },
+        {
+          "name": "Knežević, Mario",
+          "pos": "DC",
+          "rating": 62,
+          "salary": 300000
+        },
+        {
+          "name": "Barraza, Jacinto",
+          "pos": "DC",
+          "rating": 67,
+          "salary": 5000000
+        },
+        {
+          "name": "Igobet, Ignacio",
+          "pos": "DC",
+          "rating": 73,
+          "salary": 3000000
+        }
+      ]
+    },
+    {
+      "name": "Athletic Club Tigers",
+      "players": [
+        {
+          "name": "Sedano, Pablo",
+          "pos": "ARQ",
+          "rating": 85,
+          "salary": 80000000
+        },
+        {
+          "name": "Cruzero, Josué",
+          "pos": "ARQ",
+          "rating": 69,
+          "salary": 800000
+        },
+        {
+          "name": "Splitten, Eric",
+          "pos": "DFC",
+          "rating": 86,
+          "salary": 90000000
+        },
+        {
+          "name": "Junk, Heinz",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 35000000
+        },
+        {
+          "name": "Cruncher, Rock",
+          "pos": "DFC",
+          "rating": 84,
+          "salary": 65000000
+        },
+        {
+          "name": "Bravo, Joaquin",
+          "pos": "DFC",
+          "rating": 79,
+          "salary": 60000000
+        },
+        {
+          "name": "De la Vara, Joaquín",
+          "pos": "LD, MD, MCD",
+          "rating": 76,
+          "salary": 35000000
+        },
+        {
+          "name": "Legal, Nahuel",
+          "pos": "LD, LI, MD, MI",
+          "rating": 89,
+          "salary": 95000000
+        },
+        {
+          "name": "Ruvecayro, Rodrigo",
+          "pos": "LI, MI",
+          "rating": 85,
+          "salary": 80000000
+        },
+        {
+          "name": "Verdura, Pedro",
+          "pos": "LI",
+          "rating": 75,
+          "salary": 50000000
+        },
+        {
+          "name": "Elxhaper, Manuel",
+          "pos": "MCD, MC",
+          "rating": 84,
+          "salary": 75000000
+        },
+        {
+          "name": "Cortez, Gabriel",
+          "pos": "MC",
+          "rating": 85,
+          "salary": 85000000
+        },
+        {
+          "name": "Hortzard, Ben",
+          "pos": "MC",
+          "rating": 88,
+          "salary": 80000000
+        },
+        {
+          "name": "Varrick, Jarek",
+          "pos": "MCD",
+          "rating": 88,
+          "salary": 90000000
+        },
+        {
+          "name": "Gómez, Claudio",
+          "pos": "MI, LI, MC",
+          "rating": 71,
+          "salary": 4000000
+        },
+        {
+          "name": "Boobs, Big",
+          "pos": "MC",
+          "rating": 81,
+          "salary": 80000000
+        },
+        {
+          "name": "Piza, Valentin",
+          "pos": "MC, MD, MO, EXD, DC",
+          "rating": 75,
+          "salary": 50000000
+        },
+        {
+          "name": "Charvick, Robert",
+          "pos": "MO",
+          "rating": 79,
+          "salary": 30000000
+        },
+        {
+          "name": "Irpaemikha, Ramiro",
+          "pos": "SD, EXI, MI, DC",
+          "rating": 89,
+          "salary": 110000000
+        },
+        {
+          "name": "Papas, Michael",
+          "pos": "DC",
+          "rating": 92,
+          "salary": 110000000
+        },
+        {
+          "name": "Sikkak, Alperen",
+          "pos": "DC",
+          "rating": 77,
+          "salary": 30000000
+        },
+        {
+          "name": "Błaszczyk, Maksymilian",
+          "pos": "EXI",
+          "rating": 82,
+          "salary": 85000000
+        },
+        {
+          "name": "Papas, Tom",
+          "pos": "DC, SD",
+          "rating": 85,
+          "salary": 85000000
+        }
+      ]
+    },
+    {
+      "name": "Black Dragons Fútbol Club",
+      "players": [
+        {
+          "name": "Huamán, Waskhar",
+          "pos": "ARQ",
+          "rating": 84,
+          "salary": 75000000
+        },
+        {
+          "name": "Veja, Ramiro",
+          "pos": "ARQ",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Jarti, Ramón",
+          "pos": "DFC",
+          "rating": 79,
+          "salary": 40000000
+        },
+        {
+          "name": "Pomizzo, Kent",
+          "pos": "DFC",
+          "rating": 77,
+          "salary": 50000000
+        },
+        {
+          "name": "Dilf, Henrique",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Vizquerino, Roberto",
+          "pos": "DFC",
+          "rating": 73,
+          "salary": 15000000
+        },
+        {
+          "name": "Ventus, Victorino",
+          "pos": "LD",
+          "rating": 76,
+          "salary": 40000000
+        },
+        {
+          "name": "Santos, Austin Agustin",
+          "pos": "LD",
+          "rating": 73,
+          "salary": 40000000
+        },
+        {
+          "name": "Pinillo, Carlos",
+          "pos": "DFC, LI",
+          "rating": 79,
+          "salary": 50000000
+        },
+        {
+          "name": "Aragão, Noah",
+          "pos": "LI",
+          "rating": 77,
+          "salary": 50000000
+        },
+        {
+          "name": "Taglialatela, Nicolas",
+          "pos": "MCD",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Quvert, Tim",
+          "pos": "MC",
+          "rating": 82,
+          "salary": 55000000
+        },
+        {
+          "name": "Brand, Eseoghene",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 35000000
+        },
+        {
+          "name": "Shen, Nasus",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 15000000
+        },
+        {
+          "name": "Alistar, Eamon",
+          "pos": "MC",
+          "rating": 80,
+          "salary": 55000000
+        },
+        {
+          "name": "Corral, Julian",
+          "pos": "MC",
+          "rating": 77,
+          "salary": 50000000
+        },
+        {
+          "name": "Pratas, Edmundo",
+          "pos": "MO",
+          "rating": 73,
+          "salary": 40000000
+        },
+        {
+          "name": "Madara, Isuna",
+          "pos": "MO",
+          "rating": 83,
+          "salary": 50000000
+        },
+        {
+          "name": "Enthios, Athan",
+          "pos": "SD",
+          "rating": 77,
+          "salary": 35000000
+        },
+        {
+          "name": "Iriarte, Nahuel",
+          "pos": "DC",
+          "rating": 84,
+          "salary": 60000000
+        },
+        {
+          "name": "Chó Chó",
+          "pos": "DC",
+          "rating": 74,
+          "salary": 15000000
+        },
+        {
+          "name": "Londoño, Sebastian",
+          "pos": "SD, EXD, DC, EXI",
+          "rating": 79,
+          "salary": 55000000
+        },
+        {
+          "name": "De Pachuqui, Alejandro",
+          "pos": "DC",
+          "rating": 92,
+          "salary": 120000000
+        }
+      ]
+    },
+    {
+      "name": "Breffud Club de Fútbol",
+      "players": [
+        {
+          "name": "Bolinoc, Mert",
+          "pos": "ARQ",
+          "rating": 76,
+          "salary": 20000000
+        },
+        {
+          "name": "Lazoni, Esteban",
+          "pos": "ARQ",
+          "rating": 61,
+          "salary": 100000
+        },
+        {
+          "name": "Henle, Claudio",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 900000
+        },
+        {
+          "name": "Rossi, Marco",
+          "pos": "DFC",
+          "rating": 74,
+          "salary": 5000000
+        },
+        {
+          "name": "Yakuku, Manko",
+          "pos": "DFC, LD, MCD",
+          "rating": 75,
+          "salary": 15000000
+        },
+        {
+          "name": "Rawibiz, Erik",
+          "pos": "DFC",
+          "rating": 75,
+          "salary": 5000000
+        },
+        {
+          "name": "Tronchinha, Maáximo",
+          "pos": "LI",
+          "rating": 68,
+          "salary": 10000000
+        },
+        {
+          "name": "Pem, Kalevi",
+          "pos": "LI, MI, EXI",
+          "rating": 82,
+          "salary": 55000000
+        },
+        {
+          "name": "Antonio, Ángel",
+          "pos": "LD",
+          "rating": 79,
+          "salary": 40000000
+        },
+        {
+          "name": "Huidouir, Katsaroglou",
+          "pos": "LD",
+          "rating": 73,
+          "salary": 4000000
+        },
+        {
+          "name": "Barragan, Ricardo",
+          "pos": "MCD, MC",
+          "rating": 74,
+          "salary": 15000000
+        },
+        {
+          "name": "Martins, Ricardo",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 20000000
+        },
+        {
+          "name": "Cuevas, Fernando",
+          "pos": "MC",
+          "rating": 79,
+          "salary": 35000000
+        },
+        {
+          "name": "Penna, Ezequiel",
+          "pos": "MC, MCD, MI, MD",
+          "rating": 78,
+          "salary": 50000000
+        },
+        {
+          "name": "Penna, Thomas",
+          "pos": "MO, MC, SD, MI, MD",
+          "rating": 77,
+          "salary": 40000000
+        },
+        {
+          "name": "Ojquera, Alfredo",
+          "pos": "SD, MO, MC",
+          "rating": 81,
+          "salary": 35000000
+        },
+        {
+          "name": "Toyllo, Nahuel",
+          "pos": "MC, MI, MD, SD",
+          "rating": 84,
+          "salary": 70000000
+        },
+        {
+          "name": "Monnet Paquet, NivekD",
+          "pos": "SD, DC",
+          "rating": 82,
+          "salary": 55000000
+        },
+        {
+          "name": "Basli, Suerdem",
+          "pos": "SD",
+          "rating": 74,
+          "salary": 5000000
+        },
+        {
+          "name": "Kodro, Kevin",
+          "pos": "DC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Zapico, Mariano",
+          "pos": "DC",
+          "rating": 83,
+          "salary": 65000000
+        }
+      ]
+    },
+    {
+      "name": "Chambo Fútbol Club",
+      "players": [
+        {
+          "name": "Rutigliano, Dario",
+          "pos": "ARQ",
+          "rating": 81,
+          "salary": 50000000
+        },
+        {
+          "name": "Villegas, Ramiro",
+          "pos": "ARQ",
+          "rating": 67,
+          "salary": 5000000
+        },
+        {
+          "name": "Alvar, Alan",
+          "pos": "DFC",
+          "rating": 84,
+          "salary": 70000000
+        },
+        {
+          "name": "Madeiros, Pedro",
+          "pos": "DFC",
+          "rating": 79,
+          "salary": 45000000
+        },
+        {
+          "name": "Irimia, Cisco",
+          "pos": "DFC",
+          "rating": 76,
+          "salary": 40000000
+        },
+        {
+          "name": "Struck, George",
+          "pos": "DFC",
+          "rating": 84,
+          "salary": 60000000
+        },
+        {
+          "name": "Dapem, Zlatko",
+          "pos": "LI",
+          "rating": 82,
+          "salary": 65000000
+        },
+        {
+          "name": "McHalliston Jr.",
+          "pos": "LI, LD",
+          "rating": 77,
+          "salary": 45000000
+        },
+        {
+          "name": "Oliveira, Vinicius",
+          "pos": "LD, MD",
+          "rating": 82,
+          "salary": 60000000
+        },
+        {
+          "name": "Tanodi, Matias",
+          "pos": "LD",
+          "rating": 79,
+          "salary": 30000000
+        },
+        {
+          "name": "Talavera, Leandro",
+          "pos": "MCD, MC",
+          "rating": 88,
+          "salary": 100000000
+        },
+        {
+          "name": "Rantoa, Fernando",
+          "pos": "MCD, MC",
+          "rating": 75,
+          "salary": 3000000
+        },
+        {
+          "name": "Aramburu Reyes, Paolo",
+          "pos": "MC",
+          "rating": 77,
+          "salary": 20000000
+        },
+        {
+          "name": "Zarate, Tomás",
+          "pos": "MC, MO, SD",
+          "rating": 85,
+          "salary": 70000000
+        },
+        {
+          "name": "Martinez Guillén, Fernando",
+          "pos": "MC, MCD, MO",
+          "rating": 86,
+          "salary": 100000000
+        },
+        {
+          "name": "Sperione, Axel",
+          "pos": "MC, MO",
+          "rating": 84,
+          "salary": 90000000
+        },
+        {
+          "name": "Guzzo, Milton",
+          "pos": "MO, SD, MC, DC",
+          "rating": 88,
+          "salary": 90000000
+        },
+        {
+          "name": "Villalba, Joaquín",
+          "pos": "SD, EXD, MC, MD",
+          "rating": 72,
+          "salary": 30000000
+        },
+        {
+          "name": "Ballester, Diego",
+          "pos": "SD, EXI, EXD, MI, MD",
+          "rating": 81,
+          "salary": 70000000
+        },
+        {
+          "name": "Padrnos, Miroslawy",
+          "pos": "MC, MI, EXI, MO",
+          "rating": 78,
+          "salary": 15000000
+        },
+        {
+          "name": "dos Reis, Firvaldo",
+          "pos": "SD, MO, EXI, EXD, DC",
+          "rating": 76,
+          "salary": 50000000
+        },
+        {
+          "name": "Minarech, Pablo",
+          "pos": "DC",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Eris, Diego",
+          "pos": "DC",
+          "rating": 78,
+          "salary": 20000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Akatsuki",
+      "players": [
+        {
+          "name": "Barbera, Agustín",
+          "pos": "ARQ",
+          "rating": 77,
+          "salary": 40000000
+        },
+        {
+          "name": "Van der Velden, Mark",
+          "pos": "ARQ",
+          "rating": 65,
+          "salary": 400000
+        },
+        {
+          "name": "Hidan, Hernán",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Gaara, Sand",
+          "pos": "DFC",
+          "rating": 74,
+          "salary": 45000000
+        },
+        {
+          "name": "Chipidubi, Rogelio",
+          "pos": "DFC",
+          "rating": 75,
+          "salary": 35000000
+        },
+        {
+          "name": "Deidara, Sakuhin",
+          "pos": "LD",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Nazahara, Sawako",
+          "pos": "LD, LI",
+          "rating": 69,
+          "salary": 10000000
+        },
+        {
+          "name": "López, Esteban",
+          "pos": "LI",
+          "rating": 79,
+          "salary": 35000000
+        },
+        {
+          "name": "Greco, Dante",
+          "pos": "LI",
+          "rating": 69,
+          "salary": 5000000
+        },
+        {
+          "name": "Murphy, Kyle",
+          "pos": "MCD",
+          "rating": 78,
+          "salary": 45000000
+        },
+        {
+          "name": "Obito, Jubii",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Stronzoduro, Arturo",
+          "pos": "MC",
+          "rating": 77,
+          "salary": 20000000
+        },
+        {
+          "name": "Mikhailovna Kujou, Ali",
+          "pos": "MC",
+          "rating": 71,
+          "salary": 30000000
+        },
+        {
+          "name": "Kakuzu, Hata",
+          "pos": "MC",
+          "rating": 71,
+          "salary": 4000000
+        },
+        {
+          "name": "Vergil, Neo",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 45000000
+        },
+        {
+          "name": "Daminowicz, Julien",
+          "pos": "MC",
+          "rating": 76,
+          "salary": 50000000
+        },
+        {
+          "name": "Arsenio, Robert",
+          "pos": "EXI",
+          "rating": 71,
+          "salary": 30000000
+        },
+        {
+          "name": "Itachi, Uchi",
+          "pos": "SD, EXD",
+          "rating": 76,
+          "salary": 20000000
+        },
+        {
+          "name": "Kisame, Hoshigaki",
+          "pos": "DC",
+          "rating": 78,
+          "salary": 40000000
+        },
+        {
+          "name": "Legal, Rubén",
+          "pos": "DC",
+          "rating": 67,
+          "salary": 80000
+        },
+        {
+          "name": "Dante, Zacarías",
+          "pos": "DC",
+          "rating": 78,
+          "salary": 15000000
+        },
+        {
+          "name": "Vlatokov, Robert",
+          "pos": "DC",
+          "rating": 75,
+          "salary": 10000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Gatunos",
+      "players": [
+        {
+          "name": "Mannoia, Adriano",
+          "pos": "ARQ",
+          "rating": 78,
+          "salary": 15000000
+        },
+        {
+          "name": "Thelion, Javier",
+          "pos": "ARQ",
+          "rating": 67,
+          "salary": 5000000
+        },
+        {
+          "name": "Curawski, Miroslaw",
+          "pos": "DFC",
+          "rating": 76,
+          "salary": 20000000
+        },
+        {
+          "name": "Foras, Santiago",
+          "pos": "DFC, LI",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Sardino, Leandro",
+          "pos": "DFC",
+          "rating": 77,
+          "salary": 40000000
+        },
+        {
+          "name": "Laci, Roberto",
+          "pos": "DFC",
+          "rating": 79,
+          "salary": 35000000
+        },
+        {
+          "name": "Tinchorz, Martín",
+          "pos": "DFC",
+          "rating": 75,
+          "salary": 20000000
+        },
+        {
+          "name": "Oñante, Jefferson",
+          "pos": "LD",
+          "rating": 79,
+          "salary": 50000000
+        },
+        {
+          "name": "Yulay, Julian",
+          "pos": "LD",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Opozembe, Tammy",
+          "pos": "LI",
+          "rating": 75,
+          "salary": 20000000
+        },
+        {
+          "name": "Tirumalessa, Ammid",
+          "pos": "MC, MI",
+          "rating": 77,
+          "salary": 15000000
+        },
+        {
+          "name": "Sarakarya, Udgodner",
+          "pos": "MCD",
+          "rating": 70,
+          "salary": 20000000
+        },
+        {
+          "name": "Marijko, DeDiej",
+          "pos": "MO",
+          "rating": 76,
+          "salary": 50000000
+        },
+        {
+          "name": "Atilio, Paolo",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 20000000
+        },
+        {
+          "name": "Kohout, Alfonz",
+          "pos": "MC, MD",
+          "rating": 74,
+          "salary": 10000000
+        },
+        {
+          "name": "Hernández, Javier",
+          "pos": "MC, MCD",
+          "rating": 77,
+          "salary": 20000000
+        },
+        {
+          "name": "Piofczyk, Herbert",
+          "pos": "MC",
+          "rating": 77,
+          "salary": 35000000
+        },
+        {
+          "name": "Brainless, Gabriel",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Lasbi, Nahuel",
+          "pos": "SD, MC, EXI, EXD",
+          "rating": 75,
+          "salary": 40000000
+        },
+        {
+          "name": "Frippio, Dario",
+          "pos": "DC, MO, SD",
+          "rating": 77,
+          "salary": 15000000
+        },
+        {
+          "name": "Ramírez, Martín \"Bodoke\"",
+          "pos": "DC, SD",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Le Petier, Cohen",
+          "pos": "DC, SD",
+          "rating": 73,
+          "salary": 40000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Lions",
+      "players": [
+        {
+          "name": "Navas, Ordono \"Pato\"",
+          "pos": "ARQ",
+          "rating": 82,
+          "salary": 50000000
+        },
+        {
+          "name": "Gonsalvo, Adán",
+          "pos": "ARQ",
+          "rating": 71,
+          "salary": 1000000
+        },
+        {
+          "name": "Montes de Oca, Mauro",
+          "pos": "DFC",
+          "rating": 84,
+          "salary": 75000000
+        },
+        {
+          "name": "Ivanov, Jurggan",
+          "pos": "DFC",
+          "rating": 88,
+          "salary": 95000000
+        },
+        {
+          "name": "Minol, Franco",
+          "pos": "DFC",
+          "rating": 71,
+          "salary": 10000000
+        },
+        {
+          "name": "Stincher, Jay",
+          "pos": "DFC, MCD, MC",
+          "rating": 75,
+          "salary": 3000000
+        },
+        {
+          "name": "Campos, Federico",
+          "pos": "LI, LD, MI",
+          "rating": 84,
+          "salary": 80000000
+        },
+        {
+          "name": "Riverá, Federico",
+          "pos": "LD, DFC, LI",
+          "rating": 83,
+          "salary": 60000000
+        },
+        {
+          "name": "Amores, Nicolás",
+          "pos": "LI",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Pereira, Lucas",
+          "pos": "LD",
+          "rating": 71,
+          "salary": 15000000
+        },
+        {
+          "name": "Zenak, Genáro",
+          "pos": "MCD, MC",
+          "rating": 82,
+          "salary": 80000000
+        },
+        {
+          "name": "Heredia, Nehuén",
+          "pos": "MC, MI, MD, MO",
+          "rating": 87,
+          "salary": 90000000
+        },
+        {
+          "name": "Grapasbórras, Ricardo",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 10000000
+        },
+        {
+          "name": "Borköglü, Budizlaw",
+          "pos": "MC, MD, MI, MO, EXD",
+          "rating": 89,
+          "salary": 85000000
+        },
+        {
+          "name": "Vynion, Edgar",
+          "pos": "MC",
+          "rating": 85,
+          "salary": 85000000
+        },
+        {
+          "name": "Salsodeli, Nicolo",
+          "pos": "MC",
+          "rating": 80,
+          "salary": 60000000
+        },
+        {
+          "name": "Jobim, Steven",
+          "pos": "SD, EXI, EXD, DC",
+          "rating": 91,
+          "salary": 100000000
+        },
+        {
+          "name": "Mur, Alejandro",
+          "pos": "SD, EXD, DC",
+          "rating": 87,
+          "salary": 95000000
+        },
+        {
+          "name": "Seco, Ignacio",
+          "pos": "EXD, SD, EXI",
+          "rating": 73,
+          "salary": 30000000
+        },
+        {
+          "name": "Matijević, Nedjeljko",
+          "pos": "EXI",
+          "rating": 81,
+          "salary": 80000000
+        },
+        {
+          "name": "Furman, Benito",
+          "pos": "DC",
+          "rating": 74,
+          "salary": 5000000
+        },
+        {
+          "name": "Luizabinho",
+          "pos": "DC",
+          "rating": 89,
+          "salary": 90000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Perrunos",
+      "players": [
+        {
+          "name": "Libman, Michel",
+          "pos": "ARQ",
+          "rating": 67,
+          "salary": 800000
+        },
+        {
+          "name": "Pereira, Matías",
+          "pos": "ARQ, DC",
+          "rating": 81,
+          "salary": 65000000
+        },
+        {
+          "name": "Patez, Julian",
+          "pos": "DFC, LI",
+          "rating": 75,
+          "salary": 20000000
+        },
+        {
+          "name": "Dogo, Alfredo",
+          "pos": "DFC, LI, MCD",
+          "rating": 67,
+          "salary": 3000000
+        },
+        {
+          "name": "Swan, Ali",
+          "pos": "DFC",
+          "rating": 75,
+          "salary": 700000
+        },
+        {
+          "name": "Lacco, Agustin",
+          "pos": "DFC, MCD",
+          "rating": 73,
+          "salary": 20000000
+        },
+        {
+          "name": "Larcheveque, Oleksandr",
+          "pos": "DFC",
+          "rating": 78,
+          "salary": 15000000
+        },
+        {
+          "name": "Dyinga, Marcelo",
+          "pos": "LD, MD",
+          "rating": 77,
+          "salary": 4000000
+        },
+        {
+          "name": "Ryvolo, Oscar",
+          "pos": "LI, MI",
+          "rating": 77,
+          "salary": 3000000
+        },
+        {
+          "name": "Quinchu, Amyr",
+          "pos": "LD",
+          "rating": 75,
+          "salary": 5000000
+        },
+        {
+          "name": "Aquia, Alessio",
+          "pos": "LI",
+          "rating": 75,
+          "salary": 35000000
+        },
+        {
+          "name": "Roth, Peer",
+          "pos": "MCD",
+          "rating": 81,
+          "salary": 60000000
+        },
+        {
+          "name": "Niño, Gaston",
+          "pos": "MI, MC, MD",
+          "rating": 67,
+          "salary": 5000000
+        },
+        {
+          "name": "Menenez, Sebastián",
+          "pos": "MC, MI, MD",
+          "rating": 77,
+          "salary": 30000000
+        },
+        {
+          "name": "Alfonse, Matías",
+          "pos": "MC, MI, MD",
+          "rating": 76,
+          "salary": 30000000
+        },
+        {
+          "name": "Itoshi, Sae",
+          "pos": "MC",
+          "rating": 71,
+          "salary": 10000000
+        },
+        {
+          "name": "Albatroz, Oscar",
+          "pos": "MCD, DFC",
+          "rating": 75,
+          "salary": 15000000
+        },
+        {
+          "name": "Kura, Facundo",
+          "pos": "MC, MI, MD, MO",
+          "rating": 73,
+          "salary": 35000000
+        },
+        {
+          "name": "Legal, Valentín",
+          "pos": "MO, MC, MI, MD",
+          "rating": 84,
+          "salary": 75000000
+        },
+        {
+          "name": "Lavada, Lucas",
+          "pos": "EXD, MD, LD, SD, EXI",
+          "rating": 73,
+          "salary": 35000000
+        },
+        {
+          "name": "Peña Spólita, Tomás",
+          "pos": "EXI, MI, EXD, LI",
+          "rating": 78,
+          "salary": 55000000
+        },
+        {
+          "name": "Phawa, Victor",
+          "pos": "DC",
+          "rating": 74,
+          "salary": 30000000
+        },
+        {
+          "name": "Giménez, Julio",
+          "pos": "DC",
+          "rating": 70,
+          "salary": 5000000
+        },
+        {
+          "name": "Perroloco, Gerardo",
+          "pos": "DC",
+          "rating": 77,
+          "salary": 40000000
+        },
+        {
+          "name": "Dogo, Enzo",
+          "pos": "SD",
+          "rating": 72,
+          "salary": 35000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Pochoclo",
+      "players": [
+        {
+          "name": "Bellón, Adrián",
+          "pos": "ARQ",
+          "rating": 75,
+          "salary": 3000000
+        },
+        {
+          "name": "Mesanza, Alfredo",
+          "pos": "ARQ",
+          "rating": 69,
+          "salary": 900000
+        },
+        {
+          "name": "Marxinho, Julio",
+          "pos": "DFC",
+          "rating": 74,
+          "salary": 3000000
+        },
+        {
+          "name": "Romeu, Constantino",
+          "pos": "DFC",
+          "rating": 76,
+          "salary": 40000000
+        },
+        {
+          "name": "Del Pueblo, Nestor",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 0
+        },
+        {
+          "name": "Herllanez, Baptista",
+          "pos": "DFC",
+          "rating": 78,
+          "salary": 20000000
+        },
+        {
+          "name": "Mensha, Nuru",
+          "pos": "LD",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Santos, Joao",
+          "pos": "LI",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Leiva, Renzo",
+          "pos": "LI, LD",
+          "rating": 78,
+          "salary": 40000000
+        },
+        {
+          "name": "Kasami, Haijima",
+          "pos": "MCD",
+          "rating": 79,
+          "salary": 55000000
+        },
+        {
+          "name": "Matos, Paulo",
+          "pos": "MCD",
+          "rating": 73,
+          "salary": 2000000
+        },
+        {
+          "name": "Kukinha",
+          "pos": "MC",
+          "rating": 80,
+          "salary": 45000000
+        },
+        {
+          "name": "Gerinha, Gerónimo",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Migos, Javier",
+          "pos": "SD, MI, MC, MD",
+          "rating": 73,
+          "salary": 5000000
+        },
+        {
+          "name": "López, Matías",
+          "pos": "MO, MC, MCD",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Becerra, Ignacio",
+          "pos": "MO",
+          "rating": 77,
+          "salary": 15000000
+        },
+        {
+          "name": "Hoffman, Thomas",
+          "pos": "MC",
+          "rating": 76,
+          "salary": 15000000
+        },
+        {
+          "name": "Yornköklu, Koyk",
+          "pos": "SD",
+          "rating": 75,
+          "salary": 5000000
+        },
+        {
+          "name": "Morales, Germán",
+          "pos": "DC",
+          "rating": 76,
+          "salary": 10000000
+        },
+        {
+          "name": "Ambrona, Carlos",
+          "pos": "DC",
+          "rating": 73,
+          "salary": 4000000
+        },
+        {
+          "name": "Fenómeno, Omarinho",
+          "pos": "DC",
+          "rating": 84,
+          "salary": 55000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Pescopagano",
+      "players": [
+        {
+          "name": "Juslio, Darío",
+          "pos": "ARQ",
+          "rating": 60,
+          "salary": 100000
+        },
+        {
+          "name": "Poros, Martín",
+          "pos": "ARQ",
+          "rating": 82,
+          "salary": 65000000
+        },
+        {
+          "name": "Pauleta, Genaro",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 600000
+        },
+        {
+          "name": "Mariño, José Luis",
+          "pos": "DFC",
+          "rating": 80,
+          "salary": 45000000
+        },
+        {
+          "name": "Jónas Albarzi",
+          "pos": "DFC, LD",
+          "rating": 79,
+          "salary": 40000000
+        },
+        {
+          "name": "Barceló Marín, Godofredo",
+          "pos": "DFC",
+          "rating": 60,
+          "salary": 700000
+        },
+        {
+          "name": "González, Edgard",
+          "pos": "DFC",
+          "rating": 64,
+          "salary": 1000000
+        },
+        {
+          "name": "Takashiwa, Takana",
+          "pos": "LI, MI",
+          "rating": 82,
+          "salary": 55000000
+        },
+        {
+          "name": "Barrientos, Lucas",
+          "pos": "LI, LD, MI, MD",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Damio, Leandro",
+          "pos": "LI, LD, MI",
+          "rating": 69,
+          "salary": 3000000
+        },
+        {
+          "name": "Torres, Pablo",
+          "pos": "MCD, MC",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Dimitru, Dimitri",
+          "pos": "MCD, MC",
+          "rating": 85,
+          "salary": 70000000
+        },
+        {
+          "name": "Minondo, Alessio",
+          "pos": "MC, MI, MD, MO",
+          "rating": 81,
+          "salary": 45000000
+        },
+        {
+          "name": "Valverde, Julián",
+          "pos": "MC, MI, MD",
+          "rating": 86,
+          "salary": 85000000
+        },
+        {
+          "name": "Chambers, Jhonathan",
+          "pos": "MC, MO, MI, MD",
+          "rating": 90,
+          "salary": 100000000
+        },
+        {
+          "name": "Fernandes, Leonardo",
+          "pos": "EXI",
+          "rating": 76,
+          "salary": 55000000
+        },
+        {
+          "name": "Altamirano, Rogelio",
+          "pos": "SD, DC",
+          "rating": 71,
+          "salary": 30000000
+        },
+        {
+          "name": "Ojeda, Hernán",
+          "pos": "SD, DC",
+          "rating": 67,
+          "salary": 3000000
+        },
+        {
+          "name": "Sólómó, Emmanuel",
+          "pos": "DC",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Martin, De la Fuente",
+          "pos": "MC, MO, MI, MD",
+          "rating": 72,
+          "salary": 35000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Sarpag",
+      "players": [
+        {
+          "name": "Mendoza, Iván",
+          "pos": "ARQ",
+          "rating": 77,
+          "salary": 40000000
+        },
+        {
+          "name": "Kayo, Rodrigo",
+          "pos": "ARQ",
+          "rating": 72,
+          "salary": 3000000
+        },
+        {
+          "name": "Matos Dorrego, Damián",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 1000000
+        },
+        {
+          "name": "Zilmanari, Hernán",
+          "pos": "DFC",
+          "rating": 80,
+          "salary": 35000000
+        },
+        {
+          "name": "Olvajo, Roberto",
+          "pos": "DFC",
+          "rating": 83,
+          "salary": 60000000
+        },
+        {
+          "name": "Francardo, Alonso",
+          "pos": "DFC",
+          "rating": 74,
+          "salary": 5000000
+        },
+        {
+          "name": "Nababkin, Hariz",
+          "pos": "LI",
+          "rating": 77,
+          "salary": 30000000
+        },
+        {
+          "name": "Huaso, Mauricio",
+          "pos": "LD",
+          "rating": 75,
+          "salary": 10000000
+        },
+        {
+          "name": "Manzanera, Gustavo \"Gusti\"",
+          "pos": "LI",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Maicolinho, Michel",
+          "pos": "LD, LI",
+          "rating": 72,
+          "salary": 4000000
+        },
+        {
+          "name": "Cordarrel, Nicolás",
+          "pos": "MCD",
+          "rating": 75,
+          "salary": 5000000
+        },
+        {
+          "name": "Docrán, Bautista",
+          "pos": "MCD",
+          "rating": 81,
+          "salary": 60000000
+        },
+        {
+          "name": "Ferrada Souza, Joan",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 10000000
+        },
+        {
+          "name": "Chinnici, Nicolás",
+          "pos": "MO, DC, SD",
+          "rating": 76,
+          "salary": 35000000
+        },
+        {
+          "name": "Puertolas, Santiago",
+          "pos": "MO",
+          "rating": 84,
+          "salary": 65000000
+        },
+        {
+          "name": "Momboloilo, Telmo",
+          "pos": "MC, MO, MCD, MI, MD",
+          "rating": 76,
+          "salary": 15000000
+        },
+        {
+          "name": "Óscarzinho",
+          "pos": "SD",
+          "rating": 81,
+          "salary": 35000000
+        },
+        {
+          "name": "Cacáo, Luisao",
+          "pos": "SD",
+          "rating": 76,
+          "salary": 15000000
+        },
+        {
+          "name": "Cozzani, Agustín",
+          "pos": "SD, DC",
+          "rating": 75,
+          "salary": 20000000
+        },
+        {
+          "name": "Samora, Ignacio",
+          "pos": "DC",
+          "rating": 76,
+          "salary": 5000000
+        },
+        {
+          "name": "Swarzyk, Günsen",
+          "pos": "DC",
+          "rating": 85,
+          "salary": 70000000
+        },
+        {
+          "name": "Sanne, Kügl",
+          "pos": "SD, EXI, EXD",
+          "rating": 74,
+          "salary": 4000000
+        },
+        {
+          "name": "Duachipa, Juan Carlos",
+          "pos": "DC",
+          "rating": 67,
+          "salary": 5000000
+        }
+      ]
+    },
+    {
+      "name": "Club Deportivo Miralbueno",
+      "players": [
+        {
+          "name": "Peral, Leandro",
+          "pos": "ARQ",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Marion, Thibault-Roger",
+          "pos": "ARQ",
+          "rating": 61,
+          "salary": 700000
+        },
+        {
+          "name": "Sabaque, Jonatan",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Navas, Bautista",
+          "pos": "DFC",
+          "rating": 63,
+          "salary": 500000
+        },
+        {
+          "name": "Williams Martínez, Andrés",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 800000
+        },
+        {
+          "name": "Pablo, Mateo",
+          "pos": "LI",
+          "rating": 63,
+          "salary": 500000
+        },
+        {
+          "name": "Adas, Ernes",
+          "pos": "LD",
+          "rating": 69,
+          "salary": 1000000
+        },
+        {
+          "name": "Kusakin, Matías",
+          "pos": "LD",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Szymusiuk, Jefran",
+          "pos": "LI",
+          "rating": 77,
+          "salary": 30000000
+        },
+        {
+          "name": "Michot Agorda, Jean",
+          "pos": "DFC",
+          "rating": 66,
+          "salary": 4000000
+        },
+        {
+          "name": "Quinquillo, Pablo",
+          "pos": "MCD",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Butichelli, Juan",
+          "pos": "MCD",
+          "rating": 62,
+          "salary": 100000
+        },
+        {
+          "name": "Jareño, Facundo",
+          "pos": "MC",
+          "rating": 67,
+          "salary": 900000
+        },
+        {
+          "name": "Gardener, Emanuel",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 1000000
+        },
+        {
+          "name": "Cabrera, Darío",
+          "pos": "MC",
+          "rating": 76,
+          "salary": 30000000
+        },
+        {
+          "name": "Johnson, Rick",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 30000000
+        },
+        {
+          "name": "Van House, Ariel",
+          "pos": "MC",
+          "rating": 74,
+          "salary": 10000000
+        },
+        {
+          "name": "Resasdems, Remis",
+          "pos": "MO, MC, MI, MD",
+          "rating": 78,
+          "salary": 55000000
+        },
+        {
+          "name": "Vultrio, Jonatan",
+          "pos": "SD",
+          "rating": 64,
+          "salary": 700000
+        },
+        {
+          "name": "Hussy, Alessio",
+          "pos": "SD",
+          "rating": 73,
+          "salary": 15000000
+        },
+        {
+          "name": "Sarmiento, Miguel",
+          "pos": "DC",
+          "rating": 72,
+          "salary": 4000000
+        },
+        {
+          "name": "Lasa, Baltazar",
+          "pos": "DC",
+          "rating": 67,
+          "salary": 900000
+        }
+      ]
+    },
+    {
+      "name": "Deportivo Zorura",
+      "players": [
+        {
+          "name": "Barrera, Claudio",
+          "pos": "ARQ",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Ëzcamin, Orde",
+          "pos": "ARQ",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Estrada, Luis",
+          "pos": "DFC",
+          "rating": 69,
+          "salary": 15000000
+        },
+        {
+          "name": "Romero, Franco",
+          "pos": "DFC",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Ochoa, Julio",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 1000000
+        },
+        {
+          "name": "Tulimira, Franco",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 800000
+        },
+        {
+          "name": "Grasso, Martín",
+          "pos": "LD",
+          "rating": 65,
+          "salary": 2000000
+        },
+        {
+          "name": "Juarez, Milton",
+          "pos": "LD",
+          "rating": 67,
+          "salary": 700000
+        },
+        {
+          "name": "Sartis, Gustavo",
+          "pos": "LI",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Gagliardi, Ernesto",
+          "pos": "LI",
+          "rating": 69,
+          "salary": 2000000
+        },
+        {
+          "name": "Rodenas, Federico",
+          "pos": "MCD",
+          "rating": 67,
+          "salary": 2000000
+        },
+        {
+          "name": "Bacal, Alexander",
+          "pos": "MCD",
+          "rating": 64,
+          "salary": 800000
+        },
+        {
+          "name": "Paniagua, Javier",
+          "pos": "MC",
+          "rating": 65,
+          "salary": 700000
+        },
+        {
+          "name": "Limeiro, César",
+          "pos": "MC",
+          "rating": 61,
+          "salary": 700000
+        },
+        {
+          "name": "Rodrigues, Alex",
+          "pos": "MC",
+          "rating": 70,
+          "salary": 5000000
+        },
+        {
+          "name": "Melendro, Gonzalo",
+          "pos": "MO",
+          "rating": 64,
+          "salary": 900000
+        },
+        {
+          "name": "Farré, Gabriel",
+          "pos": "MO",
+          "rating": 77,
+          "salary": 35000000
+        },
+        {
+          "name": "Paumann, Santiago",
+          "pos": "MC, MO",
+          "rating": 72,
+          "salary": 30000000
+        },
+        {
+          "name": "Escamilla Arregui, Eduardo",
+          "pos": "SD",
+          "rating": 65,
+          "salary": 3000000
+        },
+        {
+          "name": "Balboa, Adrián",
+          "pos": "SD",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Treganer, Yao",
+          "pos": "DC",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Deyamba, Youba",
+          "pos": "DC",
+          "rating": 75,
+          "salary": 30000000
+        }
+      ]
+    },
+    {
+      "name": "Dintra Ferdinand Kazem",
+      "players": [
+        {
+          "name": "da Conceição, João Guilherme",
+          "pos": "ARQ",
+          "rating": 64,
+          "salary": 2000000
+        },
+        {
+          "name": "Samiir, Samir",
+          "pos": "ARQ",
+          "rating": 74,
+          "salary": 2000000
+        },
+        {
+          "name": "Avello, Aires",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Bessa, Thiago",
+          "pos": "DFC",
+          "rating": 66,
+          "salary": 700000
+        },
+        {
+          "name": "Pablette, Fabio",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Razmeniaga, Norberto",
+          "pos": "DFC",
+          "rating": 69,
+          "salary": 700000
+        },
+        {
+          "name": "Kasimo, Gregorio",
+          "pos": "LI",
+          "rating": 67,
+          "salary": 800000
+        },
+        {
+          "name": "Sarasavio, Oscar",
+          "pos": "LD",
+          "rating": 74,
+          "salary": 15000000
+        },
+        {
+          "name": "Adrover, Fabricio",
+          "pos": "LI",
+          "rating": 71,
+          "salary": 4000000
+        },
+        {
+          "name": "Garces Flamante, Ramiro",
+          "pos": "LD",
+          "rating": 64,
+          "salary": 600000
+        },
+        {
+          "name": "Graym, David",
+          "pos": "MCD",
+          "rating": 65,
+          "salary": 600000
+        },
+        {
+          "name": "Kolo-Kané",
+          "pos": "MCD",
+          "rating": 72,
+          "salary": 3000000
+        },
+        {
+          "name": "Matajudíos, Lorenzo",
+          "pos": "MCD",
+          "rating": 68,
+          "salary": 10000000
+        },
+        {
+          "name": "Manelo, Dante",
+          "pos": "MCD, MC",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Lienneman, Bingham",
+          "pos": "MC",
+          "rating": 73,
+          "salary": 4000000
+        },
+        {
+          "name": "Montiel, Alejandro",
+          "pos": "MC",
+          "rating": 64,
+          "salary": 900000
+        },
+        {
+          "name": "Puré, Andrés",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 1000000
+        },
+        {
+          "name": "Kesim, Cumhur",
+          "pos": "MC",
+          "rating": 74,
+          "salary": 3000000
+        },
+        {
+          "name": "Salvatierra, Martín",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 2000000
+        },
+        {
+          "name": "Van Dijen, Leandro",
+          "pos": "MC",
+          "rating": 73,
+          "salary": 4000000
+        },
+        {
+          "name": "Clako, Ramiro",
+          "pos": "SD",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Ilice, Lucas",
+          "pos": "DC",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Rennho, Joa",
+          "pos": "DC",
+          "rating": 62,
+          "salary": 8000
+        },
+        {
+          "name": "Chidiebube, Ignazio",
+          "pos": "DC",
+          "rating": 69,
+          "salary": 5000000
+        }
+      ]
+    },
+    {
+      "name": "Fieshida Fútbol Club",
+      "players": [
+        {
+          "name": "Cornelli, Federico",
+          "pos": "ARQ",
+          "rating": 81,
+          "salary": 55000000
+        },
+        {
+          "name": "Ramires, Julian",
+          "pos": "ARQ",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Fernández, Juan",
+          "pos": "DFC",
+          "rating": 81,
+          "salary": 45000000
+        },
+        {
+          "name": "Marino, Jorge",
+          "pos": "DFC",
+          "rating": 75,
+          "salary": 15000000
+        },
+        {
+          "name": "Guñelo, Esteban",
+          "pos": "DFC",
+          "rating": 77,
+          "salary": 5000000
+        },
+        {
+          "name": "Mengual, César",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Ballo, Uriel",
+          "pos": "LD",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Fernández, Yamil",
+          "pos": "LD",
+          "rating": 81,
+          "salary": 50000000
+        },
+        {
+          "name": "Moreno, Santiago",
+          "pos": "LI",
+          "rating": 75,
+          "salary": 15000000
+        },
+        {
+          "name": "De la Mata, Santiago",
+          "pos": "LD",
+          "rating": 65,
+          "salary": 4000000
+        },
+        {
+          "name": "Ploksinzsky, Budzislaw",
+          "pos": "MCD",
+          "rating": 71,
+          "salary": 800000
+        },
+        {
+          "name": "Resquel, Gastón",
+          "pos": "MCD",
+          "rating": 75,
+          "salary": 10000000
+        },
+        {
+          "name": "Muzzo, Diego",
+          "pos": "MC",
+          "rating": 79,
+          "salary": 50000000
+        },
+        {
+          "name": "Danio, Juan",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Guzman, Juan",
+          "pos": "MC",
+          "rating": 70,
+          "salary": 900000
+        },
+        {
+          "name": "Noble, Tomás",
+          "pos": "MD, MC, MCD",
+          "rating": 73,
+          "salary": 3000000
+        },
+        {
+          "name": "Manenera, Fausto",
+          "pos": "MO",
+          "rating": 64,
+          "salary": 800000
+        },
+        {
+          "name": "Estrella, Belisario",
+          "pos": "MO",
+          "rating": 75,
+          "salary": 50000000
+        },
+        {
+          "name": "Gutierrez, Marcos",
+          "pos": "SD",
+          "rating": 65,
+          "salary": 600000
+        },
+        {
+          "name": "Velazco, Cristian",
+          "pos": "SD",
+          "rating": 71,
+          "salary": 1000000
+        },
+        {
+          "name": "Millán, Teo",
+          "pos": "SD",
+          "rating": 50,
+          "salary": 60000
+        },
+        {
+          "name": "Mendoza Morro, Santiago",
+          "pos": "DC",
+          "rating": 80,
+          "salary": 45000000
+        },
+        {
+          "name": "Akic, Anthios",
+          "pos": "DC",
+          "rating": 78,
+          "salary": 20000000
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fútbol Club",
+      "players": [
+        {
+          "name": "Schulthieß, Sthepan",
+          "pos": "ARQ",
+          "rating": 87,
+          "salary": 80000000
+        },
+        {
+          "name": "Luther Paña, Martin",
+          "pos": "ARQ",
+          "rating": 72,
+          "salary": 4000000
+        },
+        {
+          "name": "Ribeiro, José",
+          "pos": "DFC",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Delí, Víctor",
+          "pos": "DFC",
+          "rating": 74,
+          "salary": 20000000
+        },
+        {
+          "name": "Paz Marteño, Alejandro",
+          "pos": "DFC",
+          "rating": 84,
+          "salary": 70000000
+        },
+        {
+          "name": "Martínez, Manuel",
+          "pos": "LD, DFC, MD",
+          "rating": 74,
+          "salary": 30000000
+        },
+        {
+          "name": "Lexington, Philippe",
+          "pos": "LI",
+          "rating": 84,
+          "salary": 65000000
+        },
+        {
+          "name": "Benetcochea, Ramiro",
+          "pos": "LD, MD",
+          "rating": 82,
+          "salary": 60000000
+        },
+        {
+          "name": "Gatti, Benicio",
+          "pos": "LI",
+          "rating": 71,
+          "salary": 15000000
+        },
+        {
+          "name": "Lejeune, Pierre",
+          "pos": "MCD",
+          "rating": 83,
+          "salary": 65000000
+        },
+        {
+          "name": "Huatl, Camilo",
+          "pos": "MC",
+          "rating": 82,
+          "salary": 65000000
+        },
+        {
+          "name": "Bersi, Facundo",
+          "pos": "MO, MC",
+          "rating": 88,
+          "salary": 90000000
+        },
+        {
+          "name": "Ponce, Léon",
+          "pos": "MC, MCD",
+          "rating": 76,
+          "salary": 20000000
+        },
+        {
+          "name": "Watt, Mehmed",
+          "pos": "MC, MO",
+          "rating": 77,
+          "salary": 30000000
+        },
+        {
+          "name": "de Asís, Gausho",
+          "pos": "EXI",
+          "rating": 82,
+          "salary": 55000000
+        },
+        {
+          "name": "Domingos, Caio",
+          "pos": "EXI",
+          "rating": 74,
+          "salary": 35000000
+        },
+        {
+          "name": "Ankuwilka, Yaku",
+          "pos": "DC",
+          "rating": 87,
+          "salary": 95000000
+        },
+        {
+          "name": "Bé, Patricio",
+          "pos": "EXD",
+          "rating": 81,
+          "salary": 65000000
+        },
+        {
+          "name": "Mastache, Bautista",
+          "pos": "DC",
+          "rating": 75,
+          "salary": 50000000
+        }
+      ]
+    },
+    {
+      "name": "Liberty Club de Fútbol",
+      "players": [
+        {
+          "name": "Luffy, Mono",
+          "pos": "ARQ",
+          "rating": 76,
+          "salary": 55000000
+        },
+        {
+          "name": "Sirgomme, Ramón",
+          "pos": "ARQ",
+          "rating": 71,
+          "salary": 900000
+        },
+        {
+          "name": "Portillo, Damián",
+          "pos": "DFC",
+          "rating": 81,
+          "salary": 55000000
+        },
+        {
+          "name": "Tadiglio, Facundo",
+          "pos": "DFC, LI",
+          "rating": 85,
+          "salary": 80000000
+        },
+        {
+          "name": "Stroh, Gerwin",
+          "pos": "LI",
+          "rating": 84,
+          "salary": 75000000
+        },
+        {
+          "name": "Villagra, Leandro",
+          "pos": "LD, MD",
+          "rating": 83,
+          "salary": 70000000
+        },
+        {
+          "name": "Uberdahnn, Mario",
+          "pos": "DFC",
+          "rating": 88,
+          "salary": 85000000
+        },
+        {
+          "name": "Lalo, Junior",
+          "pos": "LI",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Vitto, Ronan",
+          "pos": "DFC",
+          "rating": 73,
+          "salary": 5000000
+        },
+        {
+          "name": "Bradley, Nicholas",
+          "pos": "DFC",
+          "rating": 78,
+          "salary": 35000000
+        },
+        {
+          "name": "Vaxinho, Ramão",
+          "pos": "DFC",
+          "rating": 79,
+          "salary": 45000000
+        },
+        {
+          "name": "Campo, Pedro \"Piter\"",
+          "pos": "LD",
+          "rating": 74,
+          "salary": 15000000
+        },
+        {
+          "name": "Fuentes, Walter",
+          "pos": "MC, MCD",
+          "rating": 83,
+          "salary": 65000000
+        },
+        {
+          "name": "Hernández, Gonzalo \"Chipi\"",
+          "pos": "MC, MD, SD, EXD",
+          "rating": 79,
+          "salary": 50000000
+        },
+        {
+          "name": "Pein, Tonaga",
+          "pos": "MC, MO, SD",
+          "rating": 86,
+          "salary": 85000000
+        },
+        {
+          "name": "Fernández, Juan",
+          "pos": "MC, MI, SD",
+          "rating": 75,
+          "salary": 5000000
+        },
+        {
+          "name": "Saravia, Bryon",
+          "pos": "MC",
+          "rating": 78,
+          "salary": 40000000
+        },
+        {
+          "name": "Rocha, Carlos",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 15000000
+        },
+        {
+          "name": "Villagarcía, Eduardo",
+          "pos": "MO",
+          "rating": 77,
+          "salary": 30000000
+        },
+        {
+          "name": "Tsubaza, Ozora",
+          "pos": "MO, SD, MC, MI, MD",
+          "rating": 88,
+          "salary": 95000000
+        },
+        {
+          "name": "Zimmer, Ignacio",
+          "pos": "MO, MC, SD",
+          "rating": 87,
+          "salary": 85000000
+        },
+        {
+          "name": "Semichev, Sergey",
+          "pos": "DC",
+          "rating": 87,
+          "salary": 75000000
+        },
+        {
+          "name": "Coco, Fernando",
+          "pos": "DC, SD",
+          "rating": 79,
+          "salary": 45000000
+        }
+      ]
+    },
+    {
+      "name": "Avellán Fútbol Club",
+      "players": [
+        {
+          "name": "Pinfum, Antonio",
+          "pos": "ARQ",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Bermejo, Mariano",
+          "pos": "ARQ",
+          "rating": 62,
+          "salary": 700000
+        },
+        {
+          "name": "Aviles, Sergio",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Lazarovici, Pablo",
+          "pos": "DFC",
+          "rating": 69,
+          "salary": 2000000
+        },
+        {
+          "name": "Alarcia, Toño",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 800000
+        },
+        {
+          "name": "Céspedes Giralt, Berto",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 10000000
+        },
+        {
+          "name": "Quintilla, Dorlaán",
+          "pos": "DFC",
+          "rating": 73,
+          "salary": 40000000
+        },
+        {
+          "name": "Mandarino, Juan",
+          "pos": "LD",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Ortega, Esteban",
+          "pos": "LI",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Hermanes, Damian",
+          "pos": "LD",
+          "rating": 65,
+          "salary": 300000
+        },
+        {
+          "name": "Aucanú, Fabricio",
+          "pos": "LI",
+          "rating": 69,
+          "salary": 5000000
+        },
+        {
+          "name": "Cadistri, Santiago",
+          "pos": "MCD",
+          "rating": 67,
+          "salary": 2000000
+        },
+        {
+          "name": "Ramos, Marco",
+          "pos": "MCD",
+          "rating": 78,
+          "salary": 45000000
+        },
+        {
+          "name": "Linchev, Faradan",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "da Cunha, Donatal",
+          "pos": "MC",
+          "rating": 65,
+          "salary": 2000000
+        },
+        {
+          "name": "Díaz, Francisco",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 10000000
+        },
+        {
+          "name": "Grigoll, Ramiro",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 5000000
+        },
+        {
+          "name": "Alba, Hector",
+          "pos": "EXI",
+          "rating": 80,
+          "salary": 55000000
+        },
+        {
+          "name": "Arena, Homero",
+          "pos": "SD",
+          "rating": 76,
+          "salary": 35000000
+        },
+        {
+          "name": "Lara, José",
+          "pos": "SD",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Santos, Everton",
+          "pos": "DC",
+          "rating": 71,
+          "salary": 2000000
+        },
+        {
+          "name": "de Pablo León, Nahuel",
+          "pos": "DC",
+          "rating": 73,
+          "salary": 10000000
+        }
+      ]
+    },
+    {
+      "name": "Eslora Fútbol Club",
+      "players": [
+        {
+          "name": "Juncosa, Adrián",
+          "pos": "ARQ",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Brivosa, Daniel",
+          "pos": "ARQ",
+          "rating": 63,
+          "salary": 700000
+        },
+        {
+          "name": "Panakis, Romanos",
+          "pos": "DFC",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Lovisa, Ariel",
+          "pos": "DFC",
+          "rating": 66,
+          "salary": 800000
+        },
+        {
+          "name": "Fegaridi, Lucas",
+          "pos": "DFC",
+          "rating": 62,
+          "salary": 700000
+        },
+        {
+          "name": "Martins, Valentino",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 20000000
+        },
+        {
+          "name": "Xeneca, Geraldo",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 15000000
+        },
+        {
+          "name": "Márquez, Ramiro",
+          "pos": "LD",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Nokarasu, Tanaka",
+          "pos": "LI",
+          "rating": 72,
+          "salary": 20000000
+        },
+        {
+          "name": "Arango, Jairo",
+          "pos": "LI",
+          "rating": 63,
+          "salary": 800000
+        },
+        {
+          "name": "Roldán, Facundo",
+          "pos": "LD",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Calvo, Juan",
+          "pos": "MCD",
+          "rating": 68,
+          "salary": 2000000
+        },
+        {
+          "name": "Precambrio, Axel",
+          "pos": "MC",
+          "rating": 74,
+          "salary": 35000000
+        },
+        {
+          "name": "Villaverde, Rodrigo",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 5000000
+        },
+        {
+          "name": "Lanin, Ezequiel",
+          "pos": "MC",
+          "rating": 66,
+          "salary": 2000000
+        },
+        {
+          "name": "Chipá, Cosme",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Alem, Bruno",
+          "pos": "MC",
+          "rating": 66,
+          "salary": 3000000
+        },
+        {
+          "name": "Lavrezza, Pablo",
+          "pos": "MC",
+          "rating": 66,
+          "salary": 1000000
+        },
+        {
+          "name": "Tanea, Franco",
+          "pos": "MO, MC, SD",
+          "rating": 73,
+          "salary": 20000000
+        },
+        {
+          "name": "Estrada, Fabio",
+          "pos": "SD",
+          "rating": 72,
+          "salary": 20000000
+        },
+        {
+          "name": "Brieva, Matías",
+          "pos": "SD",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Prichoda, Jorge",
+          "pos": "DC",
+          "rating": 65,
+          "salary": 800000
+        },
+        {
+          "name": "Cuda, Gianpaolo",
+          "pos": "DC",
+          "rating": 66,
+          "salary": 3000000
+        },
+        {
+          "name": "Blanco, Hétor",
+          "pos": "DC",
+          "rating": 77,
+          "salary": 20000000
+        },
+        {
+          "name": "Esterquemeto, Fabián",
+          "pos": "MC, MCD",
+          "rating": 72,
+          "salary": 15000000
+        }
+      ]
+    },
+    {
+      "name": "Deportivo Internacional",
+      "players": [
+        {
+          "name": "Dodrv, Armando",
+          "pos": "ARQ",
+          "rating": 72,
+          "salary": 3000000
+        },
+        {
+          "name": "Karathanasis, Konstant",
+          "pos": "ARQ",
+          "rating": 62,
+          "salary": 800000
+        },
+        {
+          "name": "Brietto, Gastón",
+          "pos": "DFC",
+          "rating": 66,
+          "salary": 600000
+        },
+        {
+          "name": "Bengoa, Gerónimo",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 1000000
+        },
+        {
+          "name": "Porteyo, Lautaro",
+          "pos": "LI",
+          "rating": 63,
+          "salary": 300000
+        },
+        {
+          "name": "Ranza, Agustín",
+          "pos": "LD",
+          "rating": 62,
+          "salary": 200000
+        },
+        {
+          "name": "Alnudar, Renzo",
+          "pos": "LD",
+          "rating": 69,
+          "salary": 900000
+        },
+        {
+          "name": "Romeu, Isidoro",
+          "pos": "LI",
+          "rating": 60,
+          "salary": 700000
+        },
+        {
+          "name": "Maquere, Pablo",
+          "pos": "LI",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Severia, Fausto",
+          "pos": "MCD",
+          "rating": 59,
+          "salary": 60000
+        },
+        {
+          "name": "Viana, Danilo",
+          "pos": "MC",
+          "rating": 63,
+          "salary": 1000000
+        },
+        {
+          "name": "Molina, Gustavo",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Libertad, Wilson",
+          "pos": "MC",
+          "rating": 64,
+          "salary": 800000
+        },
+        {
+          "name": "Cascon, Antonio",
+          "pos": "MO",
+          "rating": 63,
+          "salary": 800000
+        },
+        {
+          "name": "Gurchapia, Mateo",
+          "pos": "MO",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Dougherty, Jared",
+          "pos": "EXD",
+          "rating": 70,
+          "salary": 20000000
+        },
+        {
+          "name": "Portetto, Julio",
+          "pos": "DC",
+          "rating": 65,
+          "salary": 800000
+        },
+        {
+          "name": "Ligüez, Nuno",
+          "pos": "DC",
+          "rating": 67,
+          "salary": 900000
+        },
+        {
+          "name": "Biddon, E",
+          "pos": "DC",
+          "rating": 70,
+          "salary": 20000000
+        },
+        {
+          "name": "Garnier, Eric",
+          "pos": "DC",
+          "rating": 62,
+          "salary": 900000
+        }
+      ]
+    },
+    {
+      "name": "Ligero Club de Fútbol",
+      "players": [
+        {
+          "name": "Elpin, Nicolas",
+          "pos": "ARQ",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Lero, Luciano",
+          "pos": "ARQ",
+          "rating": 65,
+          "salary": 2000000
+        },
+        {
+          "name": "Manza, Santiago",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 5000000
+        },
+        {
+          "name": "Kusanovic, Mario",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 4000000
+        },
+        {
+          "name": "Caicedo, Jefferson",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 4000000
+        },
+        {
+          "name": "Nicuesa, Eric",
+          "pos": "LD",
+          "rating": 69,
+          "salary": 1000000
+        },
+        {
+          "name": "Moski, Tarat",
+          "pos": "LI",
+          "rating": 69,
+          "salary": 4000000
+        },
+        {
+          "name": "Confalonieri, Franco",
+          "pos": "LD",
+          "rating": 70,
+          "salary": 4000000
+        },
+        {
+          "name": "Maciel, Christian",
+          "pos": "MCD, MC",
+          "rating": 67,
+          "salary": 900000
+        },
+        {
+          "name": "Luz, Martín",
+          "pos": "MCD",
+          "rating": 70,
+          "salary": 4000000
+        },
+        {
+          "name": "Torce, Marcelo",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 4000000
+        },
+        {
+          "name": "Glasa, Ulises",
+          "pos": "MC",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Cleron, Nehuen",
+          "pos": "MC",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Grabarckzak, Heinz",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 900000
+        },
+        {
+          "name": "Kang, Liu",
+          "pos": "MO",
+          "rating": 72,
+          "salary": 4000000
+        },
+        {
+          "name": "Susuki, Tanaka",
+          "pos": "MO",
+          "rating": 69,
+          "salary": 15000000
+        },
+        {
+          "name": "Nodgeson, Sergio",
+          "pos": "SD",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Seanord, Alejo",
+          "pos": "DC",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Necro, Mauro",
+          "pos": "DC",
+          "rating": 69,
+          "salary": 4000000
+        },
+        {
+          "name": "Vilela, Vinicius",
+          "pos": "DC",
+          "rating": 70,
+          "salary": 5000000
+        },
+        {
+          "name": "Oghren, Wynne",
+          "pos": "DFC",
+          "rating": 73,
+          "salary": 10000000
+        },
+        {
+          "name": "Cardosinho, Federico",
+          "pos": "MC",
+          "rating": 75,
+          "salary": 45000000
+        },
+        {
+          "name": "Rushdi, Niko",
+          "pos": "LI",
+          "rating": 67,
+          "salary": 5000000
+        }
+      ]
+    },
+    {
+      "name": "Club Social y Deportivo Dinamo",
+      "players": [
+        {
+          "name": "Cracatoa, Manuel",
+          "pos": "ARQ",
+          "rating": 69,
+          "salary": 1000000
+        },
+        {
+          "name": "Grossman, Ángel",
+          "pos": "ARQ",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Villazul, Luis Enrique",
+          "pos": "DFC",
+          "rating": 64,
+          "salary": 400000
+        },
+        {
+          "name": "Trozado, Esteban",
+          "pos": "DFC",
+          "rating": 57,
+          "salary": 50000
+        },
+        {
+          "name": "Newman, Pablo",
+          "pos": "DFC",
+          "rating": 57,
+          "salary": 70000
+        },
+        {
+          "name": "Burycz, Gabriel",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 900000
+        },
+        {
+          "name": "Giménez, Sebastián",
+          "pos": "LD",
+          "rating": 65,
+          "salary": 800000
+        },
+        {
+          "name": "Ojeda, Leandro",
+          "pos": "LD",
+          "rating": 71,
+          "salary": 5000000
+        },
+        {
+          "name": "Cuchinaider, Gastón",
+          "pos": "MCD",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Sostre, Federico",
+          "pos": "MCD",
+          "rating": 61,
+          "salary": 300000
+        },
+        {
+          "name": "González, Pires",
+          "pos": "MC",
+          "rating": 63,
+          "salary": 600000
+        },
+        {
+          "name": "Escobar, Andrés",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Francis, Martín",
+          "pos": "MC",
+          "rating": 59,
+          "salary": 300000
+        },
+        {
+          "name": "Pichano, Juan Luis",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 3000000
+        },
+        {
+          "name": "Bitobarra, Roger",
+          "pos": "SD",
+          "rating": 71,
+          "salary": 3000000
+        },
+        {
+          "name": "Pastor, Jaromo",
+          "pos": "SD",
+          "rating": 64,
+          "salary": 500000
+        },
+        {
+          "name": "Pireso, Vicente",
+          "pos": "SD",
+          "rating": 70,
+          "salary": 15000000
+        },
+        {
+          "name": "Sanfilippo, Nazareno",
+          "pos": "DC",
+          "rating": 70,
+          "salary": 1000000
+        },
+        {
+          "name": "Penco, Samuel",
+          "pos": "DC",
+          "rating": 62,
+          "salary": 400000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Bangresal",
+      "players": [
+        {
+          "name": "Valdez, Mariano",
+          "pos": "ARQ",
+          "rating": 60,
+          "salary": 100000
+        },
+        {
+          "name": "Rivadavia, Benito",
+          "pos": "ARQ",
+          "rating": 70,
+          "salary": 900000
+        },
+        {
+          "name": "Pastrana, Juan",
+          "pos": "DFC",
+          "rating": 71,
+          "salary": 4000000
+        },
+        {
+          "name": "Mina, Yonas",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 900000
+        },
+        {
+          "name": "Valpatila, Juano",
+          "pos": "DFC",
+          "rating": 63,
+          "salary": 700000
+        },
+        {
+          "name": "Da Silva, Rodrinei",
+          "pos": "LI",
+          "rating": 64,
+          "salary": 1000000
+        },
+        {
+          "name": "Pederiva, Toni",
+          "pos": "LD",
+          "rating": 73,
+          "salary": 5000000
+        },
+        {
+          "name": "Barrera Oliva, C",
+          "pos": "LD",
+          "rating": 60,
+          "salary": 700000
+        },
+        {
+          "name": "Manprieto, Marcos",
+          "pos": "MCD",
+          "rating": 70,
+          "salary": 800000
+        },
+        {
+          "name": "Paola Angara, Nehuén",
+          "pos": "MC",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Bernardo, J",
+          "pos": "MC",
+          "rating": 54,
+          "salary": 100000
+        },
+        {
+          "name": "Cardoso, Ian",
+          "pos": "MC",
+          "rating": 65,
+          "salary": 2000000
+        },
+        {
+          "name": "Wiever, Iván",
+          "pos": "MC",
+          "rating": 66,
+          "salary": 2000000
+        },
+        {
+          "name": "Ferro, Marcos",
+          "pos": "MO",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Cañaveral, Pablo",
+          "pos": "MO",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "De la Cruz, B",
+          "pos": "SD",
+          "rating": 64,
+          "salary": 2000000
+        },
+        {
+          "name": "España Arribas, Baldomero",
+          "pos": "EXI",
+          "rating": 62,
+          "salary": 900000
+        },
+        {
+          "name": "Ramnalek, Emil",
+          "pos": "SD",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Navarrete, B",
+          "pos": "DC",
+          "rating": 62,
+          "salary": 800000
+        },
+        {
+          "name": "Rodríguez, Julio",
+          "pos": "DC",
+          "rating": 67,
+          "salary": 800000
+        },
+        {
+          "name": "Turuman, C",
+          "pos": "DC",
+          "rating": 55,
+          "salary": 80000
+        }
+      ]
+    },
+    {
+      "name": "White Dragons Fútbol Club",
+      "players": [
+        {
+          "name": "Ysera, Nathaniel",
+          "pos": "ARQ",
+          "rating": 76,
+          "salary": 20000000
+        },
+        {
+          "name": "Meja, Ramiro",
+          "pos": "ARQ",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Morzela, Víctor",
+          "pos": "DFC",
+          "rating": 75,
+          "salary": 30000000
+        },
+        {
+          "name": "Zabilo, Samuel",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Huerta, Pablo",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 800000
+        },
+        {
+          "name": "Papaya, Patricio",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 3000000
+        },
+        {
+          "name": "Russendall, Nicolás",
+          "pos": "LD",
+          "rating": 68,
+          "salary": 500000
+        },
+        {
+          "name": "Onassis, Tony",
+          "pos": "LD",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Pichano, Sergio",
+          "pos": "LI",
+          "rating": 66,
+          "salary": 900000
+        },
+        {
+          "name": "Khuyay, Omar",
+          "pos": "LI",
+          "rating": 71,
+          "salary": 15000000
+        },
+        {
+          "name": "Holt, Peer",
+          "pos": "MC",
+          "rating": 81,
+          "salary": 80000000
+        },
+        {
+          "name": "Cassa, Mauro",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Ordono, Facundo",
+          "pos": "MCD",
+          "rating": 73,
+          "salary": 3000000
+        },
+        {
+          "name": "Lluantez, Matias",
+          "pos": "MC",
+          "rating": 74,
+          "salary": 5000000
+        },
+        {
+          "name": "Blanko, Hugo",
+          "pos": "MO",
+          "rating": 66,
+          "salary": 4000000
+        },
+        {
+          "name": "Vilar, Érico",
+          "pos": "MC",
+          "rating": 70,
+          "salary": 800000
+        },
+        {
+          "name": "Stefano, Santino",
+          "pos": "MO",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Salisch, Julian",
+          "pos": "SD",
+          "rating": 74,
+          "salary": 4000000
+        },
+        {
+          "name": "Dodos, Pablo",
+          "pos": "DC",
+          "rating": 68,
+          "salary": 500000
+        },
+        {
+          "name": "Torres, Jonhy",
+          "pos": "DC",
+          "rating": 73,
+          "salary": 20000000
+        },
+        {
+          "name": "Legerson Jr., Agustín",
+          "pos": "SD, EXD, DC",
+          "rating": 74,
+          "salary": 35000000
+        },
+        {
+          "name": "Carvajal, Nemesio",
+          "pos": "DC",
+          "rating": 73,
+          "salary": 5000000
+        }
+      ]
+    },
+    {
+      "name": "Atlético Puerto Carreño",
+      "players": [
+        {
+          "name": "Yanes, Evaristo",
+          "pos": "ARQ",
+          "rating": 67,
+          "salary": 800000
+        },
+        {
+          "name": "Retel, Gastón",
+          "pos": "ARQ",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Senra, Abel",
+          "pos": "DFC",
+          "rating": 69,
+          "salary": 2000000
+        },
+        {
+          "name": "Molero, Marcos",
+          "pos": "DFC",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Romano, Cristian \"Piti\"",
+          "pos": "DFC",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Labraña, Gustavo",
+          "pos": "LD",
+          "rating": 66,
+          "salary": 900000
+        },
+        {
+          "name": "Adrover, Bernardo",
+          "pos": "LI",
+          "rating": 69,
+          "salary": 2000000
+        },
+        {
+          "name": "Ballo, Quique",
+          "pos": "LI",
+          "rating": 61,
+          "salary": 500000
+        },
+        {
+          "name": "Sempere, Florencio",
+          "pos": "LD",
+          "rating": 63,
+          "salary": 600000
+        },
+        {
+          "name": "López, Miguel \"Rulo\"",
+          "pos": "MCD",
+          "rating": 70,
+          "salary": 3000000
+        },
+        {
+          "name": "Almazán, José",
+          "pos": "MCD",
+          "rating": 64,
+          "salary": 700000
+        },
+        {
+          "name": "Klemikasmadek, Kemin",
+          "pos": "MCD",
+          "rating": 58,
+          "salary": 5000
+        },
+        {
+          "name": "Farfano, Hugo",
+          "pos": "MC",
+          "rating": 70,
+          "salary": 10000000
+        },
+        {
+          "name": "Mago, Víctor",
+          "pos": "MC",
+          "rating": 66,
+          "salary": 900000
+        },
+        {
+          "name": "Rionaro, Lautaro",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Chagnaff, Hugo",
+          "pos": "MC",
+          "rating": 67,
+          "salary": 700000
+        },
+        {
+          "name": "Paz, Sergio",
+          "pos": "MO",
+          "rating": 70,
+          "salary": 4000000
+        },
+        {
+          "name": "Engenho, Leonardo",
+          "pos": "MO",
+          "rating": 74,
+          "salary": 30000000
+        },
+        {
+          "name": "Avorte, Christian",
+          "pos": "SD",
+          "rating": 69,
+          "salary": 3000000
+        },
+        {
+          "name": "Calvo, Matías",
+          "pos": "DC",
+          "rating": 66,
+          "salary": 900000
+        },
+        {
+          "name": "Alcarvas, Cristian",
+          "pos": "DC",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Callor, Maximiliano",
+          "pos": "DC",
+          "rating": 71,
+          "salary": 15000000
+        },
+        {
+          "name": "Carreño, Pedro",
+          "pos": "ARQ",
+          "rating": 75,
+          "salary": 50000000
+        }
+      ]
+    },
+    {
+      "name": "Las Piedras Fútbol Club",
+      "players": [
+        {
+          "name": "Castro, Pedro",
+          "pos": "ARQ",
+          "rating": 65,
+          "salary": 200000
+        },
+        {
+          "name": "Chije, Pablo",
+          "pos": "ARQ",
+          "rating": 63,
+          "salary": 700000
+        },
+        {
+          "name": "Vonnel, Julio",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Borbun, Luciano",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 600000
+        },
+        {
+          "name": "Loreto, Osvaldo",
+          "pos": "DFC",
+          "rating": 63,
+          "salary": 500000
+        },
+        {
+          "name": "Díaz, Tulio",
+          "pos": "LI",
+          "rating": 64,
+          "salary": 200000
+        },
+        {
+          "name": "Godoy, Patricio",
+          "pos": "LD",
+          "rating": 57,
+          "salary": 50000
+        },
+        {
+          "name": "Acuña, Santiago",
+          "pos": "LD",
+          "rating": 67,
+          "salary": 900000
+        },
+        {
+          "name": "Almeida, Paulino",
+          "pos": "LD",
+          "rating": 68,
+          "salary": 900000
+        },
+        {
+          "name": "Panto, Ricardo",
+          "pos": "MCD",
+          "rating": 61,
+          "salary": 300000
+        },
+        {
+          "name": "Abacate, Horacio",
+          "pos": "MCD",
+          "rating": 66,
+          "salary": 100000
+        },
+        {
+          "name": "Especo, Carlos",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 400000
+        },
+        {
+          "name": "Panin, Martín",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 900000
+        },
+        {
+          "name": "Liño, Ángel",
+          "pos": "MC",
+          "rating": 61,
+          "salary": 300000
+        },
+        {
+          "name": "Larin, Alberto",
+          "pos": "SD",
+          "rating": 65,
+          "salary": 300000
+        },
+        {
+          "name": "Peralta, Borja",
+          "pos": "SD",
+          "rating": 64,
+          "salary": 800000
+        },
+        {
+          "name": "Parat, Mauricio",
+          "pos": "DC",
+          "rating": 60,
+          "salary": 80000
+        },
+        {
+          "name": "Del Neri, Lucas",
+          "pos": "DC",
+          "rating": 69,
+          "salary": 3000000
+        }
+      ]
+    },
+    {
+      "name": "Club Atlético Miltrán",
+      "players": [
+        {
+          "name": "Casem, Casem",
+          "pos": "ARQ",
+          "rating": 66,
+          "salary": 500000
+        },
+        {
+          "name": "Olivera, Ezequiel",
+          "pos": "ARQ",
+          "rating": 62,
+          "salary": 600000
+        },
+        {
+          "name": "Nmamba, Guto",
+          "pos": "ARQ",
+          "rating": 70,
+          "salary": 2000000
+        },
+        {
+          "name": "Gullota, Esteban",
+          "pos": "DFC",
+          "rating": 63,
+          "salary": 900000
+        },
+        {
+          "name": "Estoyanoff, Joaquín",
+          "pos": "DFC",
+          "rating": 67,
+          "salary": 5000000
+        },
+        {
+          "name": "Aleksandrov, Zamir",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 2000000
+        },
+        {
+          "name": "Faroni, José",
+          "pos": "LD",
+          "rating": 63,
+          "salary": 300000
+        },
+        {
+          "name": "Antarez, Julián",
+          "pos": "LD",
+          "rating": 67,
+          "salary": 700000
+        },
+        {
+          "name": "Gil, Fernando",
+          "pos": "LD",
+          "rating": 69,
+          "salary": 3000000
+        },
+        {
+          "name": "Fluvial, Gastón",
+          "pos": "LI",
+          "rating": 67,
+          "salary": 3000000
+        },
+        {
+          "name": "Rancho, David",
+          "pos": "MCD",
+          "rating": 72,
+          "salary": 10000000
+        },
+        {
+          "name": "Carrasco, Nahuel",
+          "pos": "MCD",
+          "rating": 64,
+          "salary": 700000
+        },
+        {
+          "name": "Sola, Martín",
+          "pos": "MCD, MC",
+          "rating": 70,
+          "salary": 800000
+        },
+        {
+          "name": "Velásquez, Lucio",
+          "pos": "MC",
+          "rating": 65,
+          "salary": 1000000
+        },
+        {
+          "name": "Novarez, Federico",
+          "pos": "MC",
+          "rating": 64,
+          "salary": 800000
+        },
+        {
+          "name": "Tabarez, Omar",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 30000000
+        },
+        {
+          "name": "Rodríguez, Cixto",
+          "pos": "MC",
+          "rating": 68,
+          "salary": 3000000
+        },
+        {
+          "name": "Juninho Ferreira, Alex",
+          "pos": "MC",
+          "rating": 73,
+          "salary": 4000000
+        },
+        {
+          "name": "Flettes, Ricardo \"Ricky\"",
+          "pos": "MO",
+          "rating": 70,
+          "salary": 900000
+        },
+        {
+          "name": "Parini, Nicola",
+          "pos": "EXI",
+          "rating": 60,
+          "salary": 500000
+        },
+        {
+          "name": "Almeida, Pedro",
+          "pos": "EXI",
+          "rating": 63,
+          "salary": 1000000
+        },
+        {
+          "name": "Quitema, Nehuén",
+          "pos": "DC",
+          "rating": 73,
+          "salary": 20000000
+        },
+        {
+          "name": "Heidergott, Gerard",
+          "pos": "DC",
+          "rating": 69,
+          "salary": 600000
+        },
+        {
+          "name": "Giamperini, Martín",
+          "pos": "DC",
+          "rating": 70,
+          "salary": 700000
+        }
+      ]
+    },
+    {
+      "name": "Sambria Fútbol Club",
+      "players": [
+        {
+          "name": "Herreras, Eduardo",
+          "pos": "ARQ",
+          "rating": 61,
+          "salary": 200000
+        },
+        {
+          "name": "Triguero, Matías",
+          "pos": "ARQ",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Traore, Zacharie",
+          "pos": "ARQ",
+          "rating": 64,
+          "salary": 1000000
+        },
+        {
+          "name": "Prowdley, Robinson",
+          "pos": "DFC",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Ruiz, Francisco",
+          "pos": "DFC",
+          "rating": 74,
+          "salary": 5000000
+        },
+        {
+          "name": "Castro, Pablo",
+          "pos": "DFC",
+          "rating": 68,
+          "salary": 1000000
+        },
+        {
+          "name": "Rey, Paolo",
+          "pos": "LI",
+          "rating": 69,
+          "salary": 1000000
+        },
+        {
+          "name": "Gandul, Benjamín",
+          "pos": "LI",
+          "rating": 65,
+          "salary": 800000
+        },
+        {
+          "name": "Pires, André",
+          "pos": "LD",
+          "rating": 66,
+          "salary": 900000
+        },
+        {
+          "name": "del Valle, Josué",
+          "pos": "MCD",
+          "rating": 69,
+          "salary": 800000
+        },
+        {
+          "name": "Ferrer, Alejandro",
+          "pos": "MC",
+          "rating": 67,
+          "salary": 1000000
+        },
+        {
+          "name": "Gomellón, Rogelio",
+          "pos": "MC",
+          "rating": 69,
+          "salary": 2000000
+        },
+        {
+          "name": "Pavón, Loreto",
+          "pos": "MC",
+          "rating": 72,
+          "salary": 15000000
+        },
+        {
+          "name": "Zaldivar, Juan",
+          "pos": "MO",
+          "rating": 72,
+          "salary": 5000000
+        },
+        {
+          "name": "Ardiles, Lorenzo",
+          "pos": "MO",
+          "rating": 66,
+          "salary": 900000
+        },
+        {
+          "name": "Ligüez, Nuno",
+          "pos": "DC",
+          "rating": 66,
+          "salary": 700000
+        },
+        {
+          "name": "Cuevas, Alexis",
+          "pos": "DC",
+          "rating": 71,
+          "salary": 1000000
+        },
+        {
+          "name": "Delverossa, Augusto",
+          "pos": "EXID",
+          "rating": 65,
+          "salary": 1000000
+        }
+      ]
+    }
+  ]
+}
